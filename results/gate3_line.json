@@ -1,0 +1,154 @@
+{
+"tails": [
+{
+"theta": 18.0,
+"E": 17.0,
+"Ep": 2.0,
+"corrected": 2710.0,
+"error": 540.0,
+"tail_from_print": 903.3,
+"rounding": 25.1,
+"tail_calculated": 972.8,
+"ratio": 1.077
+},
+{
+"theta": 26.0,
+"E": 18.03,
+"Ep": 1.75,
+"corrected": 810.0,
+"error": 160.0,
+"tail_from_print": 127.3,
+"rounding": 5.8,
+"tail_calculated": 136.8,
+"ratio": 1.075
+},
+{
+"theta": 34.0,
+"E": 14.996,
+"Ep": 1.5,
+"corrected": 326.0,
+"error": 54.0,
+"tail_from_print": 46.0,
+"rounding": 2.1,
+"tail_calculated": 44.9,
+"ratio": 0.976
+}
+],
+"line": [
+{
+"Ep": 1.75,
+"printed": 0.7,
+"miller": 0.735,
+"stein": 0.683,
+"miller_smooth": 0.641
+},
+{
+"Ep": 2.0,
+"printed": 0.752,
+"miller": 0.745,
+"stein": 0.697,
+"miller_smooth": 0.717
+},
+{
+"Ep": 2.25,
+"printed": 0.805,
+"miller": 0.794,
+"stein": 0.753,
+"miller_smooth": 0.782
+},
+{
+"Ep": 2.5,
+"printed": 0.85,
+"miller": 0.853,
+"stein": 0.821,
+"miller_smooth": 0.836
+},
+{
+"Ep": 2.75,
+"printed": 0.892,
+"miller": 0.898,
+"stein": 0.875,
+"miller_smooth": 0.882
+},
+{
+"Ep": 3.0,
+"printed": 0.918,
+"miller": 0.92,
+"stein": 0.903,
+"miller_smooth": 0.921
+},
+{
+"Ep": 3.25,
+"printed": 0.943,
+"miller": 0.968,
+"stein": 0.958,
+"miller_smooth": 0.956
+},
+{
+"Ep": 3.5,
+"printed": 0.971,
+"miller": 0.963,
+"stein": 0.957,
+"miller_smooth": 0.988
+},
+{
+"Ep": 3.75,
+"printed": 1.013,
+"miller": 1.011,
+"stein": 1.011,
+"miller_smooth": 1.018
+},
+{
+"Ep": 4.0,
+"printed": 1.055,
+"miller": 1.05,
+"stein": 1.054,
+"miller_smooth": 1.048
+},
+{
+"Ep": 4.25,
+"printed": 1.091,
+"miller": 1.099,
+"stein": 1.106,
+"miller_smooth": 1.078
+},
+{
+"Ep": 4.5,
+"printed": 1.113,
+"miller": 1.121,
+"stein": 1.13,
+"miller_smooth": 1.108
+},
+{
+"Ep": 4.75,
+"printed": 1.124,
+"miller": 1.146,
+"stein": 1.156,
+"miller_smooth": 1.14
+},
+{
+"Ep": 5.0,
+"printed": 1.126,
+"miller": 1.097,
+"stein": 1.106,
+"miller_smooth": 1.175
+},
+{
+"Ep": 5.25,
+"printed": 1.171,
+"miller": 1.22,
+"stein": 1.233,
+"miller_smooth": 1.214
+},
+{
+"Ep": 5.5,
+"printed": 1.182,
+"miller": 1.324,
+"stein": 1.343,
+"miller_smooth": 1.261
+}
+],
+"rms_miller": 0.0405,
+"rms_stein": 0.0497,
+"rms_miller_smooth": 0.0326
+}

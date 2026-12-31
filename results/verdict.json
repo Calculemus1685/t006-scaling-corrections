@@ -1,0 +1,66 @@
+{
+ "power": {
+  "met": true,
+  "right": [
+   100,
+   100
+  ]
+ },
+ "S1": {
+  "met": true,
+  "smallest_delta_non_scaling": 2506.79,
+  "best_chi2_dof": [
+   138.76,
+   132
+  ]
+ },
+ "S2_starts": {
+  "met": true,
+  "spread_n": 0.0001,
+  "worst": 0.00103
+ },
+ "S2_with_fillings": {
+  "met": false,
+  "spread_n": 0.2121,
+  "worst": 1.72531
+ },
+ "S3": {
+  "met": false,
+  "n": 0.49,
+  "err": 0.034,
+  "sigmas": 7.73,
+  "exact_function_of_xprime": {
+   "n": 0.431,
+   "n_all": 0.212,
+   "excess_of_data": 0.013,
+   "sigmas": 0.44
+  }
+ },
+ "S4": {
+  "met": true,
+  "muons": [
+   0.003,
+   0.038
+  ],
+  "electrons": [
+   0.073,
+   0.041
+  ],
+  "sigmas": -1.26
+ },
+ "O1": {
+  "met": false
+ },
+ "O2_starts": {
+  "met": false
+ },
+ "O2_with_fillings": {
+  "met": true
+ },
+ "O3": {
+  "met": false,
+  "n": 0.49,
+  "limit": 0.5
+ },
+ "verdict": "undecided"
+}

@@ -1,0 +1,408 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{float}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Did the radiative correction create scaling? A test with uncorrected electron scattering spectra from SLAC}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parskip}{0.35em}
+\emergencystretch=1.5em
+\renewcommand{\arraystretch}{1.12}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+
+\title{Did the radiative correction create scaling?\\
+A test with uncorrected electron scattering spectra from SLAC}
+\author{<<author>>}
+\date{30 December 2026}
+
+\begin{document}
+\maketitle
+
+\section*{In plain words}
+Around 1970, electrons were shot at protons in Stanford. The harder the blow, the fewer electrons bounced off; that would be so even for a single charged point. The surprise was what remained after dividing by the known rate for a point. This remainder, the response of the proton, hardly changed when the blow became more violent. The behaviour, called scaling, became the main evidence for small constituents inside the proton. But the published rates are not the measured ones.
+Electrons lose energy by emitting light, and the counts were corrected for this. The correction is large, and calculating it requires the very result one is looking for. We asked whether scaling came out of the data or was put in by the correction. It came out of the data. We took spectra printed before this correction, assumed many different
+laws for the response of the proton, calculated what each would have looked like in the detector, and compared. Every law we tried in which the response falls clearly with the violence of the collision disagrees badly with the uncorrected spectra; laws in which it falls slowly agree. The spectra are from 1974, because those of 1968 were printed only as pictures; three points read from such a picture agree. One of our four conditions,
+fixed in advance, was not met. We explain why, but by our own rules the formal verdict is therefore ``undecided''. We do not test whether the proton contains point-like parts.
+
+\begin{abstract}
+\noindent
+The proton structure function $F_2$ is, up to known factors, the ratio of the measured electron scattering cross-section to that of a point charge. At SLAC it was found to change little with momentum transfer $Q^2$ at a fixed ratio $x$ of $Q^2$ to energy loss. Between the counts and this result stands a radiative correction that needs the unknown cross-section as input. We test whether the correction produced the result. Fourteen hydrogen spectra of 1974, printed before this correction, give <<points_main>> points with $Q^2\ge1$~GeV$^2$.
+Up to <<T_max_pct>>\% of the counts at a point may come from electrons scattered under other conditions. We radiate assumed structure functions and compare them with the uncorrected data. With $n=-\mathrm{d}\ln F_2/\mathrm{d}\ln Q^2$ at fixed $x$ (the squared elastic form factors fall with <<n_elastic>>), the best assumption has a mean $n$ of <<n_eff_best>> and $\chi^2=<<chi2_best>>$ for <<dof_best>> degrees of freedom; the least bad of those fixed in advance with $n\ge1$ has $\chi^2=<<chi2_falling_min>>$.
+In our main family of functions, whose power varies smoothly with $x'=Q^2/(Q^2+W^2)$, with $W$ the mass of the final state, a mean $n$ from about 0.14 to 0.32 is allowed; with the errors as known, none of <<fam_count>> families allows 0.5. A structure function falling like the elastic form factors would show $n$ of <<rad4_min>> to <<rad4_max>> in the uncorrected values; they show $<<raw_x_min>>$ to <<raw_x_max>>. The iterated correction forgets its start to <<start_worst_pct>>\%. Muons, which radiate little, give the same slope within errors.
+A condition fixed in advance failed: where the correction is small, $n$ is $<<low_n_x>>\pm<<low_n_x_err>>$ against $<<n_common_x>>\pm<<n_common_x_err>>$ overall. A function that scales exactly in $x'$ gives nearly the same step. The formal verdict of our rules is ``undecided''; the exclusion of the clearly falling functions we tested holds in all <<variants_known_errors>> variations within or near known errors.
+\end{abstract}
+
+\section{The question}
+\label{sec:intro}
+
+From 1967 on, electrons of up to 20~GeV were scattered from protons at the Stanford Linear Accelerator Center (SLAC). If the proton breaks up, two numbers describe the collision: the momentum transfer $Q^2$, a measure of how hard the blow is, and the energy $\nu$ lost by the electron. The measured rate falls steeply with $Q^2$, as it would for a point charge. Divided by the known rate for a point charge, and by kinematic factors (Eq.~\ref{eq:f2}), it gives the structure function $F_2$. This turned out to depend almost only on the
+ratio $x=Q^2/(2M\nu)$, with $M$ the proton mass, and hardly on $Q^2$ itself \cite{bloom,breid}. This is \emph{scaling}. For elastic scattering, in which the proton stays whole, the same division leaves the squared form factors, and these do fall steeply with $Q^2$. The slow fall of $F_2$ became the experimental basis for point-like constituents \cite{riordan,kendall}.
+
+The published rates are not the counted ones. An electron can radiate a photon before, during or after the collision. It then arrives with less energy and is counted in the wrong place. Removing these events is the \emph{radiative correction}. To calculate how many electrons were displaced, one must know the rates at the places they came from, and these are what the experiment is trying to measure. This raises a fair question:
+could the slow fall of $F_2$ be a product of the correction?
+
+\paragraph{What was known.} The worry is as old as the experiment. Before the first run the inelastic cross-section was assumed to fall like the elastic one, and the correction was then expected to be so large that, in Bjorken's words, it ``threatened to swamp any signal'' \cite{bjorken}. He reproduces a figure from the original proposal that shows such a calculation for 20~GeV and 15~degrees: an assumed cross-section with and without radiation. So the idea of calculating forward is that of the planners.
+Taylor explained in 1969 that the corrections were smaller than feared because the cross-section had turned out larger than assumed \cite{taylor}. Riordan reports disagreement in the collaboration about the high rates until the corrections were completed in spring 1968 \cite{riordan}. Kendall describes how a correction can do without a model if uncorrected data cover the whole region that feeds a point \cite{kendall}.
+Whitlow reanalysed the SLAC data in 1990 with better formulas; starting from functions already fitted to the data, he found that the choice matters by typically 0.2\% \cite{whitlow}. Badelek et al.\ compared two correction schemes \cite{badelek}; Krasny reviewed the methods \cite{krasny}.
+
+\paragraph{What this paper adds.} We found no publication that radiates assumed falling structure functions and compares them with the tabulated \emph{uncorrected} data. We also found no test of the iterated correction that starts from a cross-section falling like the elastic one. We did both. The search, made twice and last on 30 December 2026, covered titles, abstracts, web results and the works listed by INSPIRE as citing our main source; it did not cover the full text of everything. We found no erratum to the sources we use.
+
+\section{From counts to the structure function}
+\label{sec:chain}
+
+Table~\ref{tab:chain} in the appendix follows the analysis step by step. The result is this: up to the uncorrected cross-section, everything rests on counts, on calibrations with the same apparatus, and on a simulation of the spectrometer. The simulation sends electrons spread at random through a model of the magnets and apertures, which was adjusted to the calibrations; it gives the accepted solid angle, changes the result by 2 to 6\%, and does not use the inelastic cross-section. One geometric correction of at most 6\% uses a formula in a scaling variable; removing or doubling it changes nothing of substance (Section~\ref{sec:vary}). Then come two calculated steps.
+
+First the \emph{elastic tail} is subtracted: electrons that scattered elastically and radiated. It follows from the separately measured elastic cross-section and does not use the inelastic result. Second comes the \emph{inelastic correction}. It needs the inelastic cross-section at lower beam energies and higher final energies, and takes it from the data being corrected. \emph{Only here does the result enter its own calculation.} 
+
+The numbers in this paper are therefore of three kinds. \emph{Counts} are read off the instrument. The \emph{uncorrected cross-section} is calibrated: it contains the corrections in the upper part of Table~\ref{tab:chain}, but none for radiation. This is what ``uncorrected'' means throughout. Turning it into a structure function adds the ratio $R$ defined below. \emph{Corrected values, fitted slopes and shares of displaced electrons} are inferred; they depend on the theory of radiation and on an assumed or fitted cross-section.
+
+Two procedures were used. In the first experiment the measured spectra were unfolded in one pass; values below the lowest beam energy were extrapolated \cite{bloom,miller}. Later a smooth function was fitted, used for the correction, refitted to the corrected values, and so on until nothing changed \cite{stein,atwoodT,mestayer}. In the passages we read, every such iteration began with data or fits that already scaled. None began with a falling cross-section.
+
+\section{Data and method}
+\label{sec:method}
+
+\paragraph{The data.} Uncorrected cross-sections as numbers exist in two places. Mestayer's thesis \cite{mestayer} prints 14 hydrogen spectra at 6 to 20.6~degrees and 6.5 to 19.5~GeV before and after the correction, with the thickness of all material in the beam. Stein et al.\ \cite{stein} print two spectra at 4~degrees. \emph{These are not the data of 1968.} They were taken in 1974 and 1971 with the same 20~GeV spectrometer,
+and corrected by procedures that grew out of the first one. For 1968 the uncorrected values survive, as far as we found, only in figures. The journal article on the 1974 experiment \cite{mest83} refers to the thesis for the tables. We typed the tables from page images and had a program read them a second time; <<digits_agree_pct>>\% of <<digits_read>> digits agreed, and the <<digits_differ>> differences were settled on the image.
+
+We use only points where the final state has a mass $W$ of at least 2~GeV, above the main resonances: <<points_all>> points, of which <<points_main>> have $Q^2\ge1$~GeV$^2$. These <<points_main>> are the main set.
+
+\paragraph{From cross-section to $F_2$.} For beam energy $E$, scattered energy $E'=E-\nu$ and angle $\theta$, the cross-section $\sigma=\mathrm{d}^2\sigma/\mathrm{d}\Omega\,\mathrm{d}E'$ gives
+\begin{equation}
+ F_2=\frac{\nu\,\sigma}{\sigma_{\mathrm M}}\left[1+\frac{2\tan^2(\theta/2)\,(1+\nu^2/Q^2)}{1+R}\right]^{-1},\qquad
+ \sigma_{\mathrm M}=\frac{\alpha^2\cos^2(\theta/2)}{4E^2\sin^4(\theta/2)},
+ \label{eq:f2}
+\end{equation}
+where $\sigma_{\mathrm M}$ is the cross-section of a point charge and $\alpha$ the fine-structure constant. $R$ is the ratio of the absorption of longitudinal and transverse photons. We use 0.18, the value of the time, and vary it from 0 to 0.5. $F_2$ taken from an uncorrected cross-section in this way is called uncorrected as well.
+
+An example shows what scaling is about. At 19.5~GeV the table of uncorrected values has <<pair_raw_a>>~pb/(GeV\,sr) at 6~degrees, $W=2.03$~GeV, and <<pair_raw_b>> at 20.6~degrees, $W=3.69$~GeV. Both points have $x$ close to 0.51, but $Q^2$ is <<pair_Q2_a>> and <<pair_Q2_b>>~GeV$^2$. The cross-section falls by a factor of <<pair_ratio_raw>>. The uncorrected $F_2$ changes by a factor of <<pair_F2>>, with an error of 0.03 without the common errors, while the squared elastic form factors fall by a factor of <<pair_ff>>.$^\dagger$
+
+\paragraph{The slope.} Scaling is turned into a number,
+\begin{equation}
+ n=-\frac{\partial\ln F_2}{\partial\ln Q^2}\quad\text{at fixed } x .
+ \label{eq:n}
+\end{equation}
+Exact scaling in $x$ is $n=0$. Elastic scattering exists at $x=1$ only, so it has no slope at fixed $x$ in our range. As a yardstick we take the same logarithmic derivative of the squared elastic form factors, $W_2^{\mathrm{el}}=(G_E^2+\tau G_M^2)/(1+\tau)$ with $\tau=Q^2/4M^2$, at the $Q^2$ of our points; its average is <<n_elastic>>. A structure function \emph{falls like the elastic one} if it has about this slope.
+What that means: for $x$ between 0.5 and 0.6 our data span $Q^2$ from <<ex_Q2_lo>> to <<ex_Q2_hi>>~GeV$^2$. Over this range the corrected $F_2$ falls by a factor of <<ex_fall>>, and $W_2^{\mathrm{el}}$ by a factor of <<ex_elastic>>.
+
+The letter $n$ appears in two ways. The \emph{mean slope} of an assumed function is Eq.~(\ref{eq:n}) at the $x$ and $Q^2$ of each of the <<points_main>> points, averaged with equal weights. The \emph{common slope} of measured values is a fit: one $n$ for all bins of $x$, with a free height for each bin. We call a function \emph{clearly falling} if its mean slope is at least 1. A slow change with $n$ of order 0.1, positive at large $x$, is known today and is no finding here.
+
+All common slopes are also given at fixed $x'=Q^2/(Q^2+W^2)$, a second variable used at SLAC, which approaches $x$ at large $Q^2$. The two differ in an important way. A function $f(x')$ that scales exactly in $x'$ has at fixed $x$ the slope
+\begin{equation}
+ n=-\frac{\mathrm{d}\ln f}{\mathrm{d}\ln x'}\;\frac{M^2x}{Q^2+M^2x},
+ \label{eq:xprime}
+\end{equation}
+which is positive where $f$ falls with $x'$. The second factor grows with $x$ at given $Q^2$.
+
+\paragraph{The forward test.} We do not correct the data. We assume a structure function, calculate the radiation it would produce in the actual target, add the elastic tail, and compare the sum with the uncorrected measurements. The assumed functions are $F_2 = D\,f(z)\,(1+Q^2/0.71)^{-p}$ with $Q^2$ in GeV$^2$, $z=x$ or $x'$, and nine values of $p$ from 0 (scaling) to 4 (falls like the square of the elastic dipole form factor, the assumption made before 1968). $D$ makes $F_2$ vanish at $Q^2=0$; in the main set it lies between <<D_min>> and 1.
+A second family depends on $W$ instead of $z$. In a third, $p$ varies with $z$ as a quadratic function. The function $f$ has five free coefficients that are fitted \emph{to the uncorrected data}, separately for every assumption, so that each gets its best chance. The coefficients may be negative. That is unphysical but favours the falling functions. Appendix~\ref{app:functions} gives all formulas and the quantity that is minimised.
+
+\paragraph{Errors.} Every point has its printed statistical error and 1.5\% in addition. The height of each spectrum may shift within 3\%, the elastic tail within 3\%, the radiated inelastic part within 10\%; a trend with the scattered energy, found in this experiment by Whitlow \cite{whitlow}, is allowed with its size. The overall height is free. We quote $\Delta=(\chi^2-\chi^2_{\mathrm{best}})/(\chi^2_{\mathrm{best}}/<<dof_best>>)$, the increase of $\chi^2$ over the best assumption in units of <<s2>>, because the best $\chi^2$ is slightly above its expectation.
+An assumption is \emph{excluded} if $\Delta\ge25$ and \emph{allowed} if $\Delta<9$; between the two we call it disfavoured. These are limits for decisions, fixed in advance, and not probabilities. In simulated data the test identified scaling in <<power_right_0>> of 100 cases and a falling structure function in <<power_right_1>> of 100.
+
+What the smaller limit, 9, means was tested afterwards.$^\dagger$ We simulated 100 data sets each with a true mean slope of <<sim_best_n>> and of <<sim_one_n>>, and fitted functions of the third family. The $\Delta$ of the true slope stayed below <<sim_95>> in 95 of 100 sets and never reached 9 (largest value <<sim_max>>). Inside one family $\Delta$ thus behaves as expected for one free number. This says nothing about how often chance would produce 25, or about a comparison of different families. We therefore attach no number of standard deviations to $\Delta$.
+
+\paragraph{Fixed in advance.} The quantities, limits and conditions for a verdict (Section~\ref{sec:verdict}) were written down before any cross-section was calculated. At that time we knew the published results, so the choice was not blind. Tests thought of later are marked with a dagger ($^\dagger$).
+
+\paragraph{Checks of the calculation.} We use the formulas of the time for the elastic tail and for repeated soft radiation \cite{mo,tsai,millerT,stein}. (i) The elastic tail printed for <<gate1_points>> points at 4~degrees is reproduced within the limit set for all of them. (ii) The published corrected spectra, radiated by our program, return the uncorrected ones to <<gate2_rms_pct>>\% (r.m.s., <<gate2_points>> points). One point misses our limit of 10\%, by 11.7\%; its measured value lies below its neighbours.
+(iii) Of three corrections quoted in \cite{millerT} we meet two; at 26~degrees we find an elastic share of <<gate3_tail_pct>>\% where 11\% is printed, outside our limit of 2~points. (iv)$^\dagger$ The inelastic part alone agrees with Stein et al.\ to <<stein_rms_pct>>\%. By our strict limits (ii) and (iii) count as missed.
+
+One finding of these checks concerns the method. The usual shortcut lets photons fly only along the directions of the two electrons. Its form was chosen in 1971 by comparison with an exact calculation for a cross-section like the one found \cite{miller,millerT}. For such a cross-section it gives <<peak_scaling>> of the full radiation on average. For one that falls like the elastic one it gives <<peak_elastic>> on average and <<peak_elastic_worst>> at worst. The shortcut is good for the published result but cannot be used to test the alternative.
+We therefore add the full angular integral. This departs from our written plan; the exclusions are the same either way.
+
+\section{How large the correction is}
+\label{sec:map}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.86\textwidth]{figures/plane.pdf}
+\caption{A small correction exists only at large $x$. Every uncorrected point is coloured by the calculated share $T$ of its counts that comes from electrons scattered under other conditions (the larger value of a scaling and a falling assumption). Lines join points of one spectrum. More than half of the counts may be displaced at the low-energy end of most spectra (rings); no point below $x=<<T_below_02_xmin>>$ has a share of a fifth or less (triangles).}
+\label{fig:plane}
+\end{figure}
+
+The published measure of the correction is the ratio of corrected to uncorrected value. In the tables of the thesis it runs from <<published_factor_min>> to <<published_factor_max>>. The thesis itself summarises the size as 0.8 to 1.4, but <<published_below_08>> of the <<published_points>> values in its tables lie below 0.8.
+
+This ratio hides much of the correction, because electrons lost from a point and electrons gained can cancel. We therefore use the share $T$ of the counts at a point that come from other conditions: elastic tail, plus inelastic events with a photon above 0.25~GeV. $T$ is not measured but calculated. As it depends on the assumed cross-section, we take the larger value from a scaling and a falling assumption. Of the <<published_near_1>> points whose published ratio is within 5\% of 1, <<published_near_1_T02>> have $T$ above 0.2.
+The median of $T$ is <<T_median>>, the largest value <<T_max>>. In <<T_above_half>> of <<points_all>> points more than half of the counts may come from elsewhere (Figure~\ref{fig:plane}). The question of this paper is therefore justified: the correction is large enough to matter.
+
+\section{The slow fall is already in the uncorrected values}
+\label{sec:raw}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/slopes.pdf}
+\caption{Before and after the correction the slope stays far below that of the squared elastic form factors (dotted line). Slope $n$ in bins of $x$ (left) and $x'$ (right). Open circles: values without any correction; filled circles: our corrected values; triangles: muons. Bars: one standard deviation including the common errors, but not the missing correction. Squares, calculated for the left panel only: what would be seen without correction if the true structure function fell like the elastic one; radiation flattens it, but not enough. The points of one bin are drawn side by side for clarity. Numbers in Table~\ref{tab:bins}.}
+\label{fig:slopes}
+\end{figure}
+
+The simplest test needs no radiative correction.$^\dagger$ Convert the uncorrected values as they stand into a structure function (Eq.~\ref{eq:f2}) and take the slope. With a common $n$ for all bins of $x$ it lies between $<<raw_x_min>>$ and <<raw_x_max>>, depending on how the points are weighted. The largest slope in any bin is <<raw_bin_max>>, with equal weights; with the weights of Table~\ref{tab:bins} it is <<raw_bin_max_full>>. So the correction did not introduce the slow fall.
+
+This alone does not settle the matter, because radiation could disguise a steep fall: displaced electrons fill up the places where few should arrive. We calculated by how much.$^\dagger$ A structure function that falls like the elastic one (mean $n$ between <<rad4_true_min>> and <<rad4_true_max>> for the two variables) would appear in the uncorrected values with $n$ between <<rad4_min>> and <<rad4_max>>. The disguise is considerable, but it ends far above what is measured. Among all assumptions of this kind with a mean $n$ of at least 1, the smallest
+apparent slope is <<rad1_min>>. The measured one is at most <<raw_x_max>>.
+
+\section{The decisive test: assume, radiate, compare}
+\label{sec:forward}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.93\textwidth]{figures/spectra.pdf}
+\caption{A clearly falling structure function cannot fit small and large momentum transfer together. Two of the 14 uncorrected spectra, same beam energy, with three assumptions after radiation. Each assumption was fitted to all <<points_main>> points, here with every spectrum held at its printed height. Below: measured over calculated. The nearly scaling function stays within <<fig_best_6_lo>> to <<fig_best_6_hi>> (left) and <<fig_best_20_lo>> to <<fig_best_20_hi>> (right); the largest value is one point near $W=2$~GeV.
+Bars, mostly hidden by the symbols: statistical error and 1.5\%. The function with $p=1$ and mean slope near 1 reaches <<fig_one_20_hi>>. The one falling like elastic scattering is wrong in both directions, by factors from <<fig_el_6_lo>> to <<fig_el_20_hi>>; its coefficients are restricted to positive values. At 6 degrees, points with $Q^2$ below 1~GeV$^2$ (largest $W$) are drawn but were not fitted.}
+\label{fig:spectra}
+\end{figure}
+
+Figure~\ref{fig:spectra} shows the test for two spectra. A structure function that hardly falls describes both. One that falls clearly may be adjusted to one of them and then fails at the other.
+
+For all <<points_main>> points the best assumption, with a power that varies with $x'$, has a mean slope of <<n_eff_best>> and $\chi^2=<<chi2_best>>$ for <<dof_best>> degrees of freedom: a good fit. Every assumption fixed in advance with a mean slope of 1 or more is excluded. The least bad has $\chi^2=<<chi2_falling_min>>$, that is $\Delta=<<delta_falling_min>>$.
+It is fitted badly even though it uses unphysical freedom: its best fit reverses the sign of the elastic tail.
+\textbf{All clearly falling structure functions that we tested are excluded by the uncorrected data} (confidence label: \emph{holds up}).
+
+The nine fixed powers might be too rigid. We therefore let the power vary with $x'$ as a quadratic function and prescribed only the mean slope$^\dagger$ (Figure~\ref{fig:price}, left). Mean slopes of 0.15 and 0.3 are allowed ($\Delta=<<delta_forced_015>>$ and <<delta_forced_03>>), 0.1 and 0.35 are disfavoured (<<delta_forced_01>> and <<delta_forced_035>>), 0.5 is excluded (<<delta_forced_05>>), and 1 is far out (<<delta_forced_1>>). The limit $\Delta=9$ is crossed near 0.14 and 0.32.
+
+\paragraph{Does this range depend on the family?} It could, because a mean slope belongs to a function and not to the data. We repeated the search with <<fam_others>> other families:$^\dagger$ a linear or cubic power, four or six coefficients, two other forms of $D$, another scale than 0.71, and $x$ instead of $x'$. Each is judged against its own best fit. In the <<fam_xp>> families built on $x'$, the main one included, the lower limit lies between <<fam_lo_min>> and <<fam_lo_max>> and the upper one between <<fam_hi_min>> and <<fam_hi_max>>.
+For the <<fam_x>> built on $x$ the limits lie lower, between <<fam_x_lo>> and <<fam_x_hi>>, but these families fit worse ($\chi^2$ of <<fam_x_chi_min>> to <<fam_x_chi_max>>). In all <<fam_count>> families slope 0.5 has $\Delta$ of at least <<fam_half_min>> and slope 1 at least <<fam_one_min>>. The range 0.14 to 0.32 is thus a statement about functions that vary smoothly with $x'$; the exclusion of 0.5 and above does not hinge on the family.
+
+\paragraph{Exact scaling is not preferred either.} In $x$ it is excluded ($p=0$: $\Delta=<<delta_p0_x>>$); in $x'$ it is disfavoured ($\Delta=<<delta_p0>>$). With $D$ held constant above 1~GeV$^2$, so that nothing but $f$ remains, the values are <<flat_p0_x>> and <<flat_p0_xp>>.$^\dagger$ The uncorrected data show a slow fall, not none.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/price.pdf}
+\caption{Left: only a slow fall agrees with the uncorrected data. Loss of agreement $\Delta$ against the mean slope of the assumed function; line: power quadratic in $x'$; circles: assumptions with a fixed power, listed in advance. Right: the iterated correction forgets where it started. Four of the six starts are drawn; the other two (a constant and the uncorrected data) end at the same value. Even from a start that falls like the elastic form factors it reaches the same slope, but one round would not have been enough.}
+\label{fig:price}
+\end{figure}
+
+\section{Does the correction remember its starting point?}
+\label{sec:unfold}
+
+\paragraph{The iterated correction does not.} We ran it from six starts: four powers $p$ from 0 to 4, a constant, and the uncorrected data. All six arrive at the same values within <<start_worst_pct>>\% at every point, after <<rounds_min>> to <<rounds_max>> rounds (Figure~\ref{fig:price}, right). \textbf{The result does not depend on the assumption at the start} (\emph{demonstrated}, for this procedure and these data).
+A single round would not do: from the elastic-like start it leaves an error of <<first_round_p4_pct>>\% in the median. Our final values agree with the published ones to <<rest_rms_pct>>\% (r.m.s.) at <<rest_points>> of <<published_points>> points; Section~\ref{sec:limits} deals with the other <<corner_points>>.
+
+\paragraph{The one-pass correction of the first papers does, to a degree.} It needs cross-sections below the lowest beam energy, which were not measured at the same angle. We filled this region in six ways, from scaling to elastic-like, each also halved and doubled. The common slope then runs from <<one_pass_min>> to <<one_pass_max>>, with an error of 0.016, and single points move by up to <<one_pass_worst_pct>>\%. No filling brings the slope near 1.
+For <<one_pass_firm>> of <<one_pass_of>> points no filling matters by more than 5\%$^\dagger$; their slope is <<firm_n_min>> to <<firm_n_max>>. 
+
+The first paper knew this. It says that the computation ``involved no specific model'' but needed ``some extrapolation''; it estimates the uncertainty from extrapolating as less than 3\%, and it states that results with a final energy above 7~GeV used no extrapolated data \cite{bloom}. Our fillings are no estimate of that uncertainty. They are a stress test with deliberately extreme assumptions, made with the data of 1974. They show that the one-pass method can depend on the filling, not that the authors erred.
+
+\section{Where the correction is small, and with muons}
+\label{sec:low}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/scan.pdf}
+\caption{The slope at fixed $x$ jumps where only small corrections are admitted, but so does that of a function which scales exactly in $x'$ (diamonds). Slope against the largest correction admitted. Left: share $T$ of displaced counts; no point has $T$ below 0.1, and the points with $T\le0.2$ all lie at large $x$. Bars: one standard deviation including common errors, for fixed weights. Right: net change $c$, the measure used in the literature, with muons; there small $c$ selects small $x$, and the slope moves the other way. On the right the electron points at fixed $x'$ hardly move.}
+\label{fig:scan}
+\end{figure}
+
+If scaling were a product of the correction, it should disappear where the correction is small. We had fixed the condition: at $T\le0.2$ the slope must agree with that of all points within two standard deviations.
+
+\paragraph{The condition failed.} At $T\le0.2$ (<<T_below_02>> points) the slope is $<<low_n_x>>\pm<<low_n_x_err>>$, for all points $<<n_common_x>>\pm<<n_common_x_err>>$. The difference is $<<step_diff>>\pm<<step_err>>$, <<low_sigma_x>> standard deviations. Its error is taken from one covariance matrix for all points, so that shared points and shared errors count once (the two slopes have a correlation of <<step_rho>>). It does not contain the poor fit of a single slope to all bins (Section~\ref{sec:vary}). Enlarging the errors by <<step_scale>> to account for that leaves <<step_scaled>> standard deviations, and the condition still fails. Taken alone this looks like support for the objection.
+
+\paragraph{The reason is the choice of points and variable.} All points with $T\le0.2$ lie above $x=<<T_below_02_xmin>>$.$^\dagger$ There the slope at fixed $x$ is larger, whatever the correction. A function that depends on $x'$ alone scales exactly in that variable, but at fixed $x$ it changes with $Q^2$ (Eq.~\ref{eq:xprime}). We take the one fitted with $p=0$ and leave out $D$. Put through the same points with the same weights it gives <<low_exact>> and <<low_exact_all>>, a step of <<step_exact>> and thus nearly the same (Figure~\ref{fig:scan}). The data exceed this step by <<low_excess_sigma>> standard deviations.
+At fixed $x'$ the two slopes are $<<low_n_xp>>\pm<<low_n_xp_err>>$ and $<<n_common_xp>>\pm<<low_err_xp_all>>$, <<low_sigma_xp>> standard deviations apart. We should have chosen $x'$, or compared equal ranges of $x$; we saw this only with the result.
+
+What the data cannot say: below $x=<<T_below_02_xmin>>$ there is no uncorrected point with a small correction, so there the test cannot be made with electrons.
+
+\paragraph{Muons.} A muon is 207 times heavier than an electron and radiates far less. The NMC experiment at CERN printed its measured cross-sections and the resulting $F_2$ (\cite{nmc}, Table~3 of version 2 of the preprint). We compare four bins of $x$ from 0.15 to 0.5. In each we use the muon points inside the $Q^2$ range of the electrons and the electron points within a factor of 1.3 of the range of the muons.
+This leaves <<mu_points>> muon points, <<mu_90>> at 90~GeV and <<mu_120>> at 120~GeV. The net change by the correction, $|$one-photon over measured value $-\,1|$, is at most <<muon_c_pct>>\%. The five printed systematic errors are treated as the table prescribes (those of the two energies independent between beam energies, the others common), with 2\% for the height at each beam energy.
+Muons give $n=<<muon_n>>\pm<<muon_err>>$ and electrons $<<muon_el_n>>\pm<<muon_el_err>>$, <<muon_sigma_abs>> standard deviations apart; no single bin differs by more than <<muon_bin_sigma_max>>. \textbf{Muons show the same slow fall} (\emph{holds up}, within the limits named next).
+
+The comparison is not fully independent of SLAC. NMC shifted the heights of its data sets relative to each other, by $-2.7\%$ at 90 and $+1.1\%$ at 120~GeV, after a joint fit with data of SLAC and BCDMS, and above $x=0.12$ it used the parametrisation of $R$ by Whitlow et al. A shift that depends on beam energy can change a slope. We undid the shifts:$^\dagger$ the muon slope becomes $<<mu_undone>>\pm<<mu_undone_err>>$, <<mu_undone_sigma>> standard deviations from the electrons. With a free height for each beam energy, which makes any such shift irrelevant, it is $<<mu_free>>\pm<<mu_free_err>>$ (<<mu_free_sigma>>). With $R=0.18$ it is <<mu_R>>.
+The agreement does not rest on the shifts. It covers four bins and one experiment. The muon values lie about 6\% lower than ours in height, which does not affect the slopes.
+
+\section{Verdict by the rules fixed in advance}
+\label{sec:verdict}
+
+\begin{table}[t]
+\centering
+\caption{The conditions written down before the analysis, and what came of them. All four in the upper part were required for a verdict in favour of the standard account, any one in the lower part for the objection.}
+\label{tab:verdict}
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{7.3cm}>{\raggedright\arraybackslash}p{7.6cm}}
+\toprule
+condition & outcome \\
+\midrule
+All clearly falling assumptions excluded, one that scales nearly ($|n|\le0.25$) allowed & \textbf{met} (smallest $\Delta$ of a falling one: <<delta_falling_min>>) \\
+The correction gives the same slope and values from all starts & \textbf{met} for the starts of the iteration; not met if the fillings of the one-pass method count as starts \\
+Same slope at $T\le0.2$ as for all points & \textbf{not met} (<<low_n_x>> against <<n_common_x>>) \\
+Muons agree with electrons & \textbf{met} (<<muon_sigma_abs>> standard deviations) \\
+\midrule
+A clearly falling assumption is allowed & not met \\
+The slope changes with the start by more than its error & not met for the iteration; met if the fillings count as starts \\
+At $T\le0.2$ the slope is at least 0.5 and larger than for all points by two standard deviations & not met, by a margin of 0.01 (<<low_n_x>>) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Neither list is complete (Table~\ref{tab:verdict}). \textbf{The formal verdict is ``undecided''.} We do not change it afterwards. One word in our rules needs an explanation. They speak of ``starts'', and use the word only for the iterated correction; that is how we apply it. Whoever counts the fillings of the one-pass method as starts gets another verdict: the sixth condition is then met, and the rules side with the objection. The verdict is also not stable: in <<O3_met_in>> of <<low_variants>> variations of the calculation the last condition is met, and the rules would then side with the objection.
+
+We think that this condition does not measure what it was meant to. In all of these variations a function that scales exactly in $x'$ shows a similar step. The data exceed it by at most <<excess_sigma_max>> standard deviations and fall short of it by at most <<O3_short_abs>>. Readers who prefer the rules to our explanation should take ``undecided'' as the result. The other findings do not depend on this choice.
+
+\section{How far the result can be pushed}
+\label{sec:vary}
+
+\begin{table}[t]
+\centering
+\caption{Variations.$^\dagger$ A selection of 20 of the <<variants>> settings, chosen to show each kind of change and the extremes; all are in \texttt{results/robust.json} of the repository. $n$: common slope of the corrected values at fixed $x$ and $x'$; ``falling'': smallest $\Delta$ of the assumptions fixed in advance with mean slope 1 or more; ``$n=1$'': $\Delta$ of the best function with mean slope 1; last column: slope at $T\le0.2$, fixed $x$. An assumption is excluded from $\Delta=25$. The lower part gives up knowledge that the experiment had. The search for ``$n=1$'' was repeated for this table and differs from Section~\ref{sec:forward} by one unit. Changing the elastic tail alone leaves $\Delta$ as it is, because the free overall height absorbs the change.}
+\label{tab:vary}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+ & $n$ ($x$) & $n$ ($x'$) & falling & $n=1$ & $n$, $T\le0.2$ \\
+\midrule
+<<t_vary>>
+\bottomrule
+\end{tabular}
+\\[3pt]
+\parbox{0.93\textwidth}{\footnotesize $^{\mathrm a}$~$R$ falling from 0.5 to 0 with $Q^2$, radiated part $+20\%$, elastic tail $-10\%$, material $+10\%$, cross-section at low $Q^2$ doubled, angle formula applied twice. $^{\mathrm b}$~The opposite of each. $^{\mathrm c}$~In this case the corrected values have no meaningful slope: the unconstrained trend tilts all spectra.}
+\end{table}
+
+We repeated the analysis with <<variants>> settings (Table~\ref{tab:vary}). Five of them give up knowledge of the errors: heights known to 10\% only, heights free, both tails free, everything free, and the printed systematic errors taken as independent from point to point. We count the other <<variants_known_errors>> as within or near known errors. In these, the common slope runs from <<var_n_x_min>> to <<var_n_x_max>> at fixed $x$ and from $<<var_n_xp_min>>$ to <<var_n_xp_max>> at fixed $x'$. Every clearly falling assumption fixed in advance stays excluded, with $\Delta$ of at least <<var_falling_min>>; the best function with slope 1 costs at least <<var_forced1_min>>, with slope 0.5 at least <<var_forced05_min>>.
+
+\paragraph{When does the test lose its power?} If both tails may take any size in every spectrum, slope 1 is still excluded ($\Delta=<<tails_free_forced1>>$) and would need radiated parts <<tails_free_factor_min>> to <<tails_free_factor_max>> times the calculated ones. If the heights of all spectra are free, slope 1 still costs <<height_free_forced1>>, and the heights would have to be wrong by $<<height_free_low_pct>>$ to $+<<height_free_high_pct>>\%$; but slope 0.5 is then allowed. If heights, tails and trend are all free at once, the test decides nothing ($\Delta=<<all_free_forced1>>$ for slope 1).
+The result therefore rests on calibration: the experimenters state that they knew each spectrum to better than 10\%.
+
+\paragraph{The common slope is not a constant of nature.} Our value of $<<n_common_x>>\pm<<n_common_x_err>>$ is an average over bins whose slopes run from $<<bin_min>>$ to <<bin_max>> (Table~\ref{tab:bins}); a single slope describes them badly ($\chi^2=<<n_common_x_chi2>>$ for 128 degrees of freedom). This is no contradiction to the good fit of Section~\ref{sec:forward}: there the slope may change with $x'$, and only its mean is quoted. With other weights for the same points it lies between <<weights_simple_x>> and <<weights_x_max>>. The error holds for fixed weights only. The slopes inside the bins are stable, except in the lowest bin, and they are what should be quoted.
+
+\section{What this does not show}
+\label{sec:limits}
+
+\paragraph{It is not a test of the first data.} The numbers we used are from 1974. One link to 1968 exists.$^\dagger$ The first paper shows an uncorrected spectrum as a figure (10~GeV, 6~degrees) \cite{bloom}. We read three points from it. The function fitted to the uncorrected data of 1974 predicts them with a ratio of measured to calculated value of <<fig1_best_min>> to <<fig1_best_max>>; for the least bad falling assumption the ratio is <<fig1_falling_min>> to <<fig1_falling_max>>.
+The remaining 5 to 8\% is mostly a difference in height that also separates the corrected values of the two experiments (<<height_1968_6>> at 6~degrees). The paper does not print the thickness of its target; we took it from Poucher's thesis \cite{poucher}. The corrected values of 1968 have slopes of $<<slope_1968_x>>\pm<<slope_1968_x_err>>$ at fixed $x$ and $<<slope_1968_xp>>\pm<<slope_1968_xp_err>>$ at fixed $x'$. Label: \emph{indicated}.
+
+\paragraph{Fifteen points remain unexplained.} At 6~degrees and final energies below 5.2~GeV our corrected values lie above the published ones, by <<corner_mean_pct>>\% on average and <<corner_worst_pct>>\% at worst. These are points where most counts are displaced, so that a difference of 6\% of the measured value becomes 15\% of the corrected one. Making both tails 15\% larger would remove most of it but spoil the agreement elsewhere.
+We could not find the cause. Only one of the 15 points belongs to the main set, and without all 6-degree data the clearly falling assumptions remain excluded ($\Delta=<<var_falling_min>>$). Label: \emph{not reproducible}.
+
+\paragraph{One radiation theory.} All calculations use quantum electrodynamics to lowest order with the usual treatment of soft photons. The test with free tails above, and the uncorrected slopes, limit how much an error there could matter.
+
+\paragraph{Missing numbers.} Three sets of data would decide what we could not: the uncorrected values of 1968 as numbers; uncorrected points with $T\le0.2$ below $x=<<T_below_02_xmin>>$; and spectra below the lowest beam energies used at 6, 15 and 18~degrees (7, 13.3 and 6.5~GeV). The tables of two further muon experiments (EMC, BCDMS) were not accessible to our automated search and were not used.
+
+\paragraph{Slow fall is not the same as constituents.} We test that the structure function falls slowly with momentum transfer. The step from there to point-like parts of the proton needs theory and further measurements, and is not examined here.
+
+\section{Conclusion}
+\label{sec:end}
+
+\begin{enumerate}\itemsep0.2em
+\item The correction is large. Up to <<T_max_pct>>\% of the counts at a point may come from electrons scattered under other conditions, and the published ratio of corrected to uncorrected value hides part of this (\emph{demonstrated}).
+\item Scaling was not created by it. The uncorrected spectra of 1974 exclude every structure function we tested that falls clearly with momentum transfer, by a wide margin and in all <<variants_known_errors>> variations within or near known errors (\emph{holds up}). For functions that vary smoothly with $x'$ the allowed mean slope is about 0.14 to 0.32; with the errors as known, none of <<fam_count>> families allows 0.5. The squared elastic form factors have <<n_elastic>>.
+\item The iterated correction forgets its starting point, even one that falls like the elastic form factors (\emph{demonstrated}). The older one-pass method depends on what is assumed below the lowest beam energy, but not enough to matter for this question (\emph{demonstrated}).
+\item One of four conditions fixed in advance failed: the slope at fixed $x$ is larger where the correction is small. Exact scaling in $x'$ would give nearly the same step (\emph{indicated}). The formal verdict stays ``undecided''.
+\end{enumerate}
+
+\appendix
+\section{The analysis chain}
+\label{app:chain}
+
+\begin{table}[H]
+\centering
+\caption{From counts to $F_2$ for the experiment of 1974; pages refer to the thesis \cite{mestayer}. The result enters its own calculation in the inelastic correction only.}
+\label{tab:chain}
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{4.7cm}>{\raggedright\arraybackslash}p{3.5cm}>{\raggedright\arraybackslash}p{1.6cm}>{\raggedright\arraybackslash}p{1.5cm}}
+\toprule
+step & what it uses & size of the correction & its error & page \\
+\midrule
+trigger & data: a second trigger & 0.25\%, at most 1\% & 0.25\% & 72, 73 \\
+track chambers & data & 4--6\% & 1.5\% & 70, 72 \\
+dead time & data: four counters of known dead time & below 1\% at 15 to 20.6 degrees; at times 5--7\% at 6 and 10 degrees & 0.5\% & 70, 72 \\
+pions mistaken for electrons & data & below 2\% for 98\% of runs; 5--20\% at 6 and 10 degrees near $E'=7$~GeV & 1--2.5\% & 72 \\
+empty target & data: runs with an empty cell & 5\% & 1.5\% & 72 \\
+electrons from photon pairs & data: runs with reversed polarity & below 1\% except at low $E'$ & 1.5\% & 72, 73 \\
+accepted solid angle & \textbf{simulation} (Monte Carlo) of the spectrometer, adjusted to calibration runs & 2\% (6 degrees) to 6\% (20.6 degrees) & 1.5\% & 61, 72, 162--168 \\
+angle and momentum scale & calibration: elastic peaks, slits & varies with $E'$ by 4\% and 9\% & 1\%, 3\% & 59, 72 \\
+asymmetric angle limits & \textbf{a formula in $x'$} & 0--6\% & 1\% & 72, 74 \\
+removal of bad runs & judgment, run by run & not stated & not stated & 75 \\
+\multicolumn{5}{l}{\emph{= uncorrected cross-section, used in this paper; systematic error about 5 to 6\%}} \\
+elastic tail & measured elastic form factors, theory, material in the beam & up to <<elastic_share_max_pct>>\% of the counts$^{\mathrm a}$ & 3\% of the tail$^{\mathrm b}$ & 76 \\
+inelastic correction & \textbf{the result itself} at other energies of the same angle; theory; material & ratio 0.46--1.37$^{\mathrm a}$ & 5\% & 72, 76--79 \\
+\multicolumn{5}{l}{\emph{= corrected cross-section; systematic error 7.5\%}} \\
+ratio $R$ & corrected data at several angles, used as a constant & 0.18 & 0.10 & \cite{miller,stein} \\
+\bottomrule
+\end{tabular}
+\\[3pt]
+\parbox{0.93\textwidth}{\footnotesize $^{\mathrm a}$~Our calculation of the tail; the ratio follows from it and the printed tables. $^{\mathrm b}$~From \cite{millerT}. All other sizes and errors as printed.}
+\end{table}
+
+\section{The assumed functions and the fit}
+\label{app:functions}
+
+\paragraph{Functions.} With $Q^2$ in GeV$^2$ and $W$ in GeV, the first and third family are
+\begin{equation}
+ F_2=D(Q^2)\,g(W)\,\bigl(1+Q^2/0.71\bigr)^{-p(z)}\sum_{i=3}^{7}a_i\,(1-z)^i,\qquad z=x\ \text{or}\ x'.
+\end{equation}
+In the first family $p$ is a constant: 0, 0.1, 0.25, 0.5, 1, 1.5, 2, 3, 4, or free. In the third, $p=b_0+b_1z+b_2z^2$. The second family is $F_2=D\,g\,(1+Q^2/0.71)^{-m}\sum_{i=0}^{4}a_i[\ln(W/2)]^i$ with $m$ from 0 to 4 in steps of 0.5. $D=1-W_2^{\mathrm{el}}(Q^2)$ lies between <<D_min>> and 1 in the main set and by itself causes a mean slope of $<<D_slope>>$.
+The factor $g=1-\exp[-(W-1.073)/0.13]$ switches $F_2$ on above the threshold for one pion. Radiation also needs $F_2$ below $W=2$~GeV; there the same function is multiplied by a common factor $1\pm0.3$. The search of Section~\ref{sec:forward} over other families replaces the quadratic power by a linear or cubic one, the five terms by four or six, $D$ by $Q^2/(Q^2+0.25)$ or by a function that is constant above 1~GeV$^2$, and 0.71 by 0.2 or 3.
+
+\paragraph{Signs.} In the test itself no coefficient is restricted, and the overall height is free as well. We require $a_i\ge0$ only where $F_2$ has to be a possible cross-section: for the falling assumption behind $T$, for the calculation of what radiation can disguise (Section~\ref{sec:raw}), and for the elastic-like curve of Figure~\ref{fig:spectra}.
+
+\paragraph{Fit.} The calculated value at a point of spectrum $s$ is
+\begin{equation}
+ m=H\,\bigl[1+h_s+t\,(E'-\bar E')\bigr]\,\bigl[(1+e_s)\,m_{\mathrm{tail}}+m_{\mathrm{soft}}+(1+r_s)\,m_{\mathrm{hard}}\bigr],
+\end{equation}
+with the elastic tail and the inelastic parts with photons below and above 0.25~GeV. We minimise $\chi^2=\sum(y-m)^2/\sigma^2+\sum(q/\delta_q)^2$. The first sum runs over the points, with $\sigma$ the statistical error and 1.5\% in quadrature. The second runs over the 44 quantities with a known error $\delta_q$: 3\% for each $h_s$ and $e_s$, 10\% for each $r_s$, 0.0042 per GeV for $t$, and 0.3 for the factor below $W=2$~GeV.
+Each of these brings its own term and does not count as free. Free are the five $a_i$, the height $H$ and, in the third family, three numbers in $p$. This gives $141-9=<<dof_best>>$ degrees of freedom for the best assumption, the number used in $\Delta$ for all.
+
+\paragraph{Common slope.} In every bin, values are moved to the mean $x$ of the bin along the best fitted function at fixed $Q^2$. Then $\ln F_2=c_{\mathrm{bin}}-n\ln Q^2$ is fitted by least squares with the full covariance matrix, which contains the common errors listed above. A bin is used if its $Q^2$ values span at least a factor of 1.5.
+
+\paragraph{Which points are used where.} Of the <<points_all>> points with $W\ge2$~GeV, <<points_main>> have $Q^2\ge1$~GeV$^2$ (main set). Of these, <<cnt_x>> lie in usable bins of $x$ and <<cnt_xp>> in usable bins of $x'$. One slope and nine heights leave 128 and 129 degrees of freedom. A published corrected value exists for <<published_points>> of the <<points_all>>; the check by re-radiation uses the <<gate2_points>> of these with a ratio of corrected to uncorrected value above 0.5.
+The one-pass correction needs several spectra at one angle. This leaves 6, 15 and 18~degrees, with <<one_pass_of>> points of the main set. Of the <<T_below_02>> points with $T\le0.2$, <<step_used>> lie in usable bins.
+
+\section{Slopes in bins}
+\label{app:bins}
+
+\begin{table}[H]
+\centering
+\caption{Slope $n$ of electrons in bins of $x$ and $x'$, corrected and uncorrected, with errors that include the common ones. For the uncorrected values the same errors are used; they describe the measurement, not the missing correction. The bins hold <<cnt_x>> and <<cnt_xp>> of the <<points_main>> points; the others lie outside the bins. $Q^2$ in GeV$^2$.}
+\label{tab:bins}
+\small
+\begin{tabular}{l@{\hspace{10pt}}cccr@{\hspace{16pt}}ccr}
+\toprule
+ & \multicolumn{4}{c}{at fixed $x$} & \multicolumn{3}{c}{at fixed $x'$} \\
+bin & $Q^2$ & corrected & uncorrected & points & corrected & uncorrected & points \\
+\midrule
+<<t_bins>>
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{Data and code availability}
+All code, the transcribed tables, results and working documents are in the repository \url{https://github.com/Calculemus1685/t006-scaling-corrections}. The rules written before the analysis are in \texttt{METHOD.md}, departures from them in \texttt{DISCREPANCIES.md}, choices in \texttt{ASSUMPTIONS.md}, and the commands in \texttt{README.md}. Every computed number in this paper is compared with the result files by a program. The version of the analysis is fixed by \texttt{code/CHECKSUMS.txt}, which lists the SHA-256 checksums of programs, results and working documents; its own begins with \texttt{<<manifest>>}.
+The sources were downloaded on 30 December 2026; addresses and checksums are listed in the repository. All cited works were read, at least in the passages used, in the version that the reference list names or links. Not openly accessible and not read: the journal versions of refs.\ \cite{mo,bloom,breid,miller,stein,mest83}, for which the laboratory preprints were used, and Breidenbach's thesis (MIT, 1970), of which we found no open copy.
+The programs, the analysis and the text were produced with <<model>> in Claude Code; the responsible researcher decides on publication. Software: Python <<py>>, numpy <<np>>, scipy <<sc>>, matplotlib <<mpl>>.
+
+\section*{Closing note}
+Results in science are never final. The findings reported here depend on the data,
+methods and sources available at the date of this paper. Further investigation,
+independent repetition and criticism are welcome.
+
+\begin{thebibliography}{99}\small\itemsep0.1em
+\bibitem{bloom} E.~D. Bloom et al., High-energy inelastic e-p scattering at 6 and 10 degrees, Phys. Rev. Lett. 23, 930 (1969), \doi{10.1103/PhysRevLett.23.930}; read as SLAC-PUB-642.
+\bibitem{breid} M. Breidenbach et al., Observed behavior of highly inelastic electron-proton scattering, Phys. Rev. Lett. 23, 935 (1969), \doi{10.1103/PhysRevLett.23.935}; read as SLAC-PUB-650.
+\bibitem{riordan} M. Riordan, The discovery of quarks, Science 256, 1287 (1992), \doi{10.1126/science.256.5061.1287}; read as SLAC-PUB-5724.
+\bibitem{kendall} H.~W. Kendall, Deep inelastic scattering: experiments on the proton and the observation of scaling, Rev. Mod. Phys. 63, 597 (1991), \doi{10.1103/RevModPhys.63.597}; read as the Nobel lecture, nobelprize.org.
+\bibitem{bjorken} J.~D. Bjorken, Particle physics and the SLAC linac: 1962--1982, FERMILAB-Conf-82/57-THY (1982), p.~13 and Fig.~13, \url{https://inspirehep.net/literature/187814}.
+\bibitem{taylor} R.~E. Taylor, Inelastic electron-proton scattering in the deep continuum region, SLAC-PUB-677 (1969), \url{https://www.slac.stanford.edu/pubs/slacpubs/0500/slac-pub-0677.pdf}.
+\bibitem{whitlow} L.~W. Whitlow, Deep inelastic structure functions from electron scattering on hydrogen, deuterium, and iron, thesis, SLAC-357 (1990), \doi{10.2172/1454058}.
+\bibitem{badelek} B. Badelek, D. Bardin, K. Kurek and C. Scholz, Radiative correction schemes in deep inelastic muon scattering, Z. Phys. C 66, 591 (1995), \doi{10.1007/BF01579633}, arXiv:hep-ph/9403238.
+\bibitem{krasny} M.~W. Krasny, Radiative corrections to DIS, Acta Phys. Polon. B 39, 1605 (2008), arXiv:0805.0690.
+\bibitem{mestayer} M.~D. Mestayer, A measurement of the proton structure functions using inelastic electron scattering, thesis, SLAC-214 (1978), \doi{10.2172/6852995}.
+\bibitem{mest83} M.~D. Mestayer et al., The ratio $\sigma_L/\sigma_T$ from deep-inelastic electron scattering, Phys. Rev. D 27, 285 (1983), \doi{10.1103/PhysRevD.27.285}; read as SLAC-PUB-2933.
+\bibitem{stein} S. Stein et al., Electron scattering at 4$^\circ$ with energies of 4.5--20 GeV, Phys. Rev. D 12, 1884 (1975), \doi{10.1103/PhysRevD.12.1884}; read as SLAC-PUB-1528.
+\bibitem{miller} G. Miller et al., Inelastic electron-proton scattering at large momentum transfers, Phys. Rev. D 5, 528 (1972), \doi{10.1103/PhysRevD.5.528}; read as SLAC-PUB-815.
+\bibitem{millerT} G. Miller, Inelastic electron scattering at large angles, thesis, SLAC-129 (1971), \url{https://inspirehep.net/literature/67114}.
+\bibitem{atwoodT} W.~B. Atwood, Electron scattering off hydrogen and deuterium at 50 and 60 degrees, thesis, SLAC-185 (1975), \url{https://inspirehep.net/literature/100718}.
+\bibitem{mo} L.~W. Mo and Y.~S. Tsai, Radiative corrections to elastic and inelastic $ep$ and $\mu p$ scattering, Rev. Mod. Phys. 41, 205 (1969), \doi{10.1103/RevModPhys.41.205}; read as SLAC-PUB-380.
+\bibitem{tsai} Y.~S. Tsai, Radiative corrections to electron scatterings, SLAC-PUB-848 (1971), \url{https://www.slac.stanford.edu/pubs/slacpubs/0750/slac-pub-0848.pdf}.
+\bibitem{nmc} M. Arneodo et al.\ (New Muon Collaboration), Measurement of the proton and deuteron structure functions, $F_2^p$ and $F_2^d$, and of the ratio $\sigma_L/\sigma_T$, Nucl. Phys. B 483, 3 (1997), \doi{10.1016/S0550-3213(96)00538-X}, arXiv:hep-ph/9610231v2.
+\bibitem{poucher} J.~S. Poucher, Inelastic electron-deuteron scattering at high energies, thesis, MIT (1971), \url{https://hdl.handle.net/1721.1/13333}.
+\end{thebibliography}
+\end{document}

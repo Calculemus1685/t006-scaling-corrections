@@ -1,0 +1,99 @@
+{
+ "pair": {
+  "raw": [
+   66900.0,
+   223.0
+  ],
+  "E": [
+   19.5,
+   19.5
+  ],
+  "x": [
+   0.512,
+   0.516
+  ],
+  "Q2": [
+   3.41,
+   13.6
+  ],
+  "ratio_raw": 300.0,
+  "ratio_point_charge": 140.3,
+  "ratio_F2_uncorrected": 1.014,
+  "ratio_F2_corrected": 0.819,
+  "F2_uncorrected": [
+   0.1281,
+   0.1299
+  ],
+  "ratio_form_factors": 150.0,
+  "error_of_ratio": 0.034,
+  "ratio_F2_R0_R05": [
+   0.939,
+   1.12
+  ]
+ },
+ "counts": {
+  "all": 156,
+  "main": 141,
+  "published": 146,
+  "three_angles": 130,
+  "by_angle": {
+   "6.0": 49,
+   "10.0": 12,
+   "15.0": 33,
+   "18.0": 48,
+   "20.6": 14
+  },
+  "bins": {
+   "x": {
+    "in_bins": 138,
+    "bins": 9,
+    "dof": 128,
+    "left_out": [
+     [
+      0.05,
+      1.27
+     ],
+     [
+      0.037,
+      1.01
+     ],
+     [
+      0.854,
+      19.03
+     ]
+    ]
+   },
+   "xp": {
+    "in_bins": 139,
+    "bins": 9,
+    "dof": 129,
+    "left_out": [
+     [
+      0.048,
+      1.27
+     ],
+     [
+      0.035,
+      1.01
+     ]
+    ]
+   }
+  }
+ },
+ "D": {
+  "range": [
+   0.926,
+   1.0
+  ],
+  "mean_slope": -0.016
+ },
+ "step": {
+  "diff": 0.233,
+  "diff_err": 0.03,
+  "correlation": 0.47,
+  "used": 49,
+  "scale": 1.94,
+  "sigmas_scaled": 4.0,
+  "exact_step": 0.219
+ }
+}

@@ -1,0 +1,12 @@
+{
+"true_n": 0.229,
+"sets": 100,
+"median_chi2": 129.2,
+"delta_median": 0.47,
+"delta_95": 3.66,
+"delta_max": 8.52,
+"above_4": 5,
+"above_9": 0,
+"n_mean": 0.232,
+"n_sd": 0.028
+}

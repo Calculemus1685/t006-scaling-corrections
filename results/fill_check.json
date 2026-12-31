@@ -1,0 +1,170 @@
+[
+{
+"angle": 15.0,
+"below_GeV": 13.3,
+"fill": "p=0 x 1",
+"points": 43,
+"Q2": [
+0.2,
+3.41
+],
+"median_ratio": 1.182,
+"min": 1.011,
+"max": 1.691,
+"rms_sigma": 3.4
+},
+{
+"angle": 15.0,
+"below_GeV": 13.3,
+"fill": "p=0 x 0.5",
+"points": 43,
+"Q2": [
+0.2,
+3.41
+],
+"median_ratio": 0.591,
+"min": 0.506,
+"max": 0.845,
+"rms_sigma": 6.4
+},
+{
+"angle": 15.0,
+"below_GeV": 13.3,
+"fill": "p=0 x 2",
+"points": 43,
+"Q2": [
+0.2,
+3.41
+],
+"median_ratio": 2.364,
+"min": 2.022,
+"max": 3.382,
+"rms_sigma": 21.7
+},
+{
+"angle": 15.0,
+"below_GeV": 13.3,
+"fill": "p=4 x 1",
+"points": 43,
+"Q2": [
+0.2,
+3.41
+],
+"median_ratio": 2.447,
+"min": 1.055,
+"max": 19.751,
+"rms_sigma": 60.6
+},
+{
+"angle": 15.0,
+"below_GeV": 13.3,
+"fill": "p=4 x 0.5",
+"points": 43,
+"Q2": [
+0.2,
+3.41
+],
+"median_ratio": 1.223,
+"min": 0.527,
+"max": 9.876,
+"rms_sigma": 26.6
+},
+{
+"angle": 15.0,
+"below_GeV": 13.3,
+"fill": "p=4 x 2",
+"points": 43,
+"Q2": [
+0.2,
+3.41
+],
+"median_ratio": 4.894,
+"min": 2.109,
+"max": 39.503,
+"rms_sigma": 130.7
+},
+{
+"angle": 18.0,
+"below_GeV": 6.5,
+"fill": "p=0 x 1",
+"points": 10,
+"Q2": [
+0.2,
+1.61
+],
+"median_ratio": 1.049,
+"min": 0.851,
+"max": 1.233,
+"rms_sigma": 2.1
+},
+{
+"angle": 18.0,
+"below_GeV": 6.5,
+"fill": "p=0 x 0.5",
+"points": 10,
+"Q2": [
+0.2,
+1.61
+],
+"median_ratio": 0.524,
+"min": 0.426,
+"max": 0.616,
+"rms_sigma": 7.1
+},
+{
+"angle": 18.0,
+"below_GeV": 6.5,
+"fill": "p=0 x 2",
+"points": 10,
+"Q2": [
+0.2,
+1.61
+],
+"median_ratio": 2.097,
+"min": 1.702,
+"max": 2.466,
+"rms_sigma": 18.3
+},
+{
+"angle": 18.0,
+"below_GeV": 6.5,
+"fill": "p=4 x 1",
+"points": 10,
+"Q2": [
+0.2,
+1.61
+],
+"median_ratio": 1.312,
+"min": 0.681,
+"max": 4.48,
+"rms_sigma": 19.3
+},
+{
+"angle": 18.0,
+"below_GeV": 6.5,
+"fill": "p=4 x 0.5",
+"points": 10,
+"Q2": [
+0.2,
+1.61
+],
+"median_ratio": 0.656,
+"min": 0.341,
+"max": 2.24,
+"rms_sigma": 8.4
+},
+{
+"angle": 18.0,
+"below_GeV": 6.5,
+"fill": "p=4 x 2",
+"points": 10,
+"Q2": [
+0.2,
+1.61
+],
+"median_ratio": 2.623,
+"min": 1.363,
+"max": 8.959,
+"rms_sigma": 48.8
+}
+]

@@ -1,0 +1,227 @@
+{
+ "note": "What each source prints. 'pdf' is the page of the PDF file, 'page' the printed page. Checked on page images unless marked.",
+ "uncorrected_tables": [
+  {
+   "source": "SLAC-214, Mestayer thesis 1978 (experiment E89, data of 1974)",
+   "table": "III-5, RAW DATA, hydrogen",
+   "page": "85-90",
+   "pdf": "49-54",
+   "settings_theta_deg_E_GeV": {
+    "6": [
+     7.0,
+     13.5,
+     16.0,
+     19.5
+    ],
+    "10": [
+     19.5
+    ],
+    "15": [
+     13.3,
+     16.0,
+     19.5
+    ],
+    "18": [
+     6.5,
+     10.4,
+     13.3,
+     16.0,
+     19.5
+    ],
+    "20.6": [
+     19.5
+    ]
+   },
+   "columns": "W [GeV], cross section [pb/GeV/sr], statistical error, systematic error",
+   "contains": "elastic peak and all radiative tails; empty target, pions and pair electrons removed"
+  },
+  {
+   "source": "SLAC-214",
+   "table": "III-5, RAW DATA, deuterium",
+   "page": "95-99",
+   "pdf": "59-63",
+   "contains": "same kind; not needed"
+  },
+  {
+   "source": "SLAC-PUB-1528, Stein et al. 1975 (experiment E61, data of 1971)",
+   "table": "XIV, columns Raw and Raw-Tails",
+   "page": "66-67",
+   "pdf": "66-67",
+   "settings_theta_deg_E_GeV": {
+    "4": [
+     13.0,
+     20.0
+    ]
+   },
+   "columns": "W [GeV], ub/GeV/sr with error; H, D, Be, Al, Cu, Au",
+   "hydrogen_points": {
+    "raw_13GeV": 9,
+    "raw_minus_tail_13GeV": 8,
+    "raw_20GeV": 13,
+    "raw_minus_tail_20GeV": 9
+   },
+   "contains": "Raw: before any radiative correction. Raw-Tails: elastic tail subtracted"
+  },
+  {
+   "source": "hep-ph/9610231, NMC 1996 (muons)",
+   "table": "3, d2sigma_meas/dxdQ2 next to F2 and R, proton",
+   "file": "arXiv source f2tab3.tex",
+   "contains": "cross section before the correction for higher-order processes (section 3.2); the column RC is the ERROR due to that correction in per cent, not the correction"
+  }
+ ],
+ "corrected_tables": [
+  {
+   "source": "SLAC-PUB-642, Bloom et al. 1969",
+   "table": "I, W >= 2 GeV, 6 and 10 degrees",
+   "pdf": "10"
+  },
+  {
+   "source": "SLAC-PUB-677, Taylor 1969",
+   "table": "1, the same data",
+   "pdf": "15"
+  },
+  {
+   "source": "SLAC-129, Miller thesis 1971",
+   "table": "3, 18, 26 and 34 degrees",
+   "page": "76",
+   "pdf": "81"
+  },
+  {
+   "source": "SLAC-PUB-815, Miller et al. 1971",
+   "table": "I, the same data",
+   "pdf": "13"
+  },
+  {
+   "source": "Poucher thesis 1971",
+   "table": "Appendix III, 6 and 10 degrees, H and D",
+   "page": "121-123",
+   "pdf": "121-123"
+  },
+  {
+   "source": "Riordan thesis 1973",
+   "table": "Appendix 4, 18, 26 and 34 degrees",
+   "page": "156-163",
+   "pdf": "157-164",
+   "read": "recognised text only, digits unreliable"
+  },
+  {
+   "source": "Bodek thesis 1973",
+   "table": "Appendix D2, H and D",
+   "page": "251-257",
+   "pdf": "254 onwards",
+   "read": "introduction and headings only"
+  },
+  {
+   "source": "SLAC-PUB-1528",
+   "table": "Appendix C, 4 degrees, H and D, seven energies",
+   "pdf": "106 onwards",
+   "read": "13, 16 and 18 GeV hydrogen seen on the page image. Corrected values: at 13 GeV and W = 3.00 GeV it gives 1.221 where Table XIV has 1.639 (raw) and 1.517 (raw minus tail)"
+  },
+  {
+   "source": "SLAC-185, Atwood thesis 1975",
+   "table": "IV-4, 50 and 60 degrees",
+   "pdf": "69-78",
+   "read": "recognised text only"
+  },
+  {
+   "source": "SLAC-214",
+   "table": "III-5, FINAL DATA, hydrogen, the same 14 settings",
+   "page": "90-94",
+   "pdf": "54-58"
+  },
+  {
+   "source": "SLAC-PUB-796 (Kiev 1970)",
+   "table": "II, 18, 26 and 34 degrees, the same data as SLAC-PUB-815",
+   "pdf": "recognised text only"
+  }
+ ],
+ "correction_factors": [
+  {
+   "source": "SLAC-214",
+   "where": "Fig. III-7 (final/raw at 6, 15, 18 degrees) and an approximate formula; point by point as FINAL divided by RAW",
+   "page": "78-79",
+   "pdf": "45"
+  },
+  {
+   "source": "SLAC-129",
+   "where": "text: factor 0.54, elastic tail 18% (18 deg, 17 GeV, E'=2); 0.70, 11% (26 deg, 18 GeV, 1.75); 0.78, 11% (34 deg, 15 GeV, 1.5)",
+   "page": "52-53",
+   "pdf": "57-58"
+  },
+  {
+   "source": "SLAC-357, Whitlow thesis 1990",
+   "where": "Tables 3.3-3.6, factor per point, only deuterium, iron and gold of E140. The hydrogen factors were in the file SIGMA.HYDROGEN on a diskette (Appendix E, page 183); no open copy found",
+   "page": "45-49, 183-184"
+  },
+  {
+   "source": "SLAC-PUB-1528",
+   "where": "point by point for hydrogen at 4 degrees, 13 and 20 GeV: Appendix C divided by Table XIV, separately for elastic tail and inelastic part",
+   "pdf": "66-67, 108-111"
+  }
+ ],
+ "uncorrected_only_in_figures": [
+  {
+   "source": "SLAC-PUB-642",
+   "where": "Fig. 1: 10 GeV, 6 degrees, before, after, ratio"
+  },
+  {
+   "source": "SLAC-PUB-677",
+   "where": "Fig. 2: the same setting"
+  },
+  {
+   "source": "SLAC-PUB-796",
+   "where": "Fig. 5: 7 GeV, 6 degrees; the elastic peak and its tail are already subtracted"
+  },
+  {
+   "source": "SLAC-PUB-815",
+   "where": "Fig. 2: 18 GeV, 26 degrees, corrected spectrum and factor"
+  },
+  {
+   "source": "Poucher thesis 1971",
+   "where": "Figs. 3.6-3.8, 3.10-3.12, 3.14-3.15, 3.18-3.19: raw points, tails, corrected values and ratio",
+   "page": "73-86"
+  },
+  {
+   "source": "SLAC-185",
+   "where": "Fig. IV-1 (share of the elastic tail) and Fig. IV-3 (factor)",
+   "page": "99, 104"
+  },
+  {
+   "source": "Kendall, Nobel lecture 1990",
+   "where": "Fig. 8: 10 GeV, 6 degrees"
+  },
+  {
+   "source": "SLAC-PUB-660, Mo 1969",
+   "where": "nothing uncorrected: Figs. 2 to 4 show corrected spectra"
+  }
+ ],
+ "target_thickness_radiation_lengths": [
+  {
+   "source": "SLAC-214, Table II-2, page 25, hydrogen",
+   "before": 0.0126,
+   "after": {
+    "6": 0.0269,
+    "10": 0.0231,
+    "15": 0.0195,
+    "18": 0.018,
+    "20.6": 0.017
+   }
+  },
+  {
+   "source": "SLAC-PUB-1528, Table II, hydrogen, 4 degrees",
+   "before": 0.005459,
+   "after": 0.011129
+  },
+  {
+   "source": "SLAC-129, page 20",
+   "text": "0.0102 target hydrogen and cell windows, 0.0078 spectrometer window, 0.0018 air; the split before and after is on page 19"
+  }
+ ],
+ "not_openly_accessible_or_not_found": [
+  "Breidenbach thesis, MIT 1970 (MIT-2098-635): no open copy found",
+  "Whitlow's files SIGMA.HYDROGEN etc. (diskette)",
+  "HEPData records of Whitlow, Miller, Stein and Bodek: automated access refused (HTTP 403), not pursued",
+  "BCDMS 1989 tables of F2 (preprint CERN-EP/89-06): CERN's server admits no automated client; the journal text on INSPIRE has no F2 table",
+  "Mo and Tsai 1969 and Mestayer et al. 1983 in the journal version: closed; preprint and thesis used"
+ ]
+}

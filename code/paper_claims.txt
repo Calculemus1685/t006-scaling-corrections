@@ -1,0 +1,255 @@
+# id | value as printed | expression over results/ (names: see check_numbers.py)
+# data and gates
+points_main | 141 | FW["main"]["points"]
+points_all | 156 | SI["counts"]["points"]
+digits_read | 24990 | SE["digits"]
+gate2_rms_pct | 2.05 | 100*G2["summary"]["W>=2, final/raw>0.5 (gate)"]["miller"]["rms"]
+published_factor_min | 0.18 | SI["counts"]["published_factor"][0]
+published_factor_max | 1.36 | SI["counts"]["published_factor"][1]
+published_points | 146 | SI["counts"]["published_points"]
+published_below_08 | 29 | SI["counts"]["published_below_08"]
+published_near_1 | 21 | SI["counts"]["published_near_1"]
+published_near_1_T02 | 20 | SI["counts"]["published_near_1_T_above_02"]
+elastic_share_max_pct | 61 | 100*SI["counts"]["elastic_share_max"]
+T_max | 0.80 | SI["counts"]["T_max"]
+T_median | 0.26 | SI["counts"]["T_median"]
+T_above_half | 25 | SI["counts"]["T_gt_05"]
+T_above_half_6deg | 13 | SI["counts"]["T_gt_05_at_6deg"]
+T_above_half_main | 15 | SI["counts"]["T_gt_05_in_main"]
+T_above_half_scaling | 15 | LO["T"]["above_half_scaling"]
+T_below_02 | 58 | SI["counts"]["T_le_02"]
+T_below_02_xmin | 0.39 | SI["counts"]["x_min_T_le_02"]
+# forward test
+power_right_0 | 100 | VE["power"]["right"][0]
+power_right_1 | 100 | VE["power"]["right"][1]
+chi2_best | 138.8 | A[0]["chi2"]
+dof_best | 132 | FW["main"]["dof"]
+n_eff_best | 0.229 | A[0]["n_eff"]
+chi2_p0 | 148.5 | get("0")["chi2"]
+delta_p0 | 9.3 | get("0")["delta"]
+delta_p0_x | 194 | get("0","x")["delta"]
+delta_falling_min | 2507 | min(r["delta"] for r in FAR)
+chi2_falling_min | 2774 | min(r["chi2"] for r in FAR)
+delta_forced_1 | 967 | lim(1.0)["delta"]
+chi2_forced_1 | 1155 | lim(1.0)["chi2"]
+delta_forced_05 | 102 | lim(0.5)["delta"]
+delta_forced_01 | 17 | lim(0.1)["delta"]
+delta_forced_015 | 6.0 | lim(0.15)["delta"]
+delta_forced_03 | 5.6 | lim(0.3)["delta"]
+delta_forced_035 | 18 | lim(0.35)["delta"]
+n_elastic | 3.35 | NO["elastic"]
+# unfolding
+n_common_x | 0.256 | LO["all_x"]["n"]
+n_common_x_err | 0.016 | LO["all_x"]["err"]
+n_common_x_chi2 | 481 | LO["all_x"]["chi2"]
+n_common_xp | 0.057 | LO["all_xp"]["n"]
+n_common_xp_chi2 | 157 | LO["all_xp"]["chi2"]
+bin_min | -0.06 | min(q["n"] for q in LO["all_x"]["per_bin"])
+bin_max | 0.58 | max(q["n"] for q in LO["all_x"]["per_bin"])
+bin_max_xp | 0.21 | max(q["n"] for q in LO["all_xp"]["per_bin"])
+start_worst_pct | 0.1 | 100*max(v["max_diff"] for v in IT.values())
+rounds_min | 4 | min(v["rounds"] for v in IT.values())
+rounds_max | 9 | max(v["rounds"] for v in IT.values())
+first_round_p4_pct | 40 | 100*IT["p=4"]["first_round"]["median_diff"]
+one_pass_min | 0.10 | min(v["n"] for v in LIT)
+one_pass_max | 0.32 | max(v["n"] for v in LIT)
+one_pass_firm | 86 | UN["firm_points"]["points"]
+one_pass_of | 115 | UN["firm_points"]["of"]
+firm_n_min | 0.241 | min(v for k, v in UN["firm_points"]["n"].items() if "wide" not in k and "peaking" not in k)
+firm_n_max | 0.242 | max(v for k, v in UN["firm_points"]["n"].items() if "wide" not in k and "peaking" not in k)
+firm_n_iterated | 0.23 | UN["firm_points"]["n_iterated"]
+# low correction
+low_n_x | 0.490 | scan("x",0.2)["n"]
+low_n_x_err | 0.034 | scan("x",0.2)["err"]
+low_sigma_x | 7.7 | scan("x",0.2)["sigmas"]
+low_exact | 0.431 | scan("x",0.2)["exact_xprime"]["n"]
+low_exact_all | 0.212 | scan("x",0.2)["exact_xprime"]["n_all"]
+low_excess_sigma | 0.4 | scan("x",0.2)["exact_xprime"]["sigmas"]
+low_n_xp | 0.132 | scan("xp",0.2)["n"]
+low_n_xp_err | 0.046 | scan("xp",0.2)["err"]
+low_sigma_xp | 1.7 | scan("xp",0.2)["sigmas"]
+# muons
+muon_n | 0.003 | MU["comparison"]["x"]["muons"]["n"]
+muon_err | 0.038 | MU["comparison"]["x"]["muons"]["err"]
+muon_el_n | 0.073 | MU["comparison"]["x"]["electrons"]["n"]
+muon_el_err | 0.041 | MU["comparison"]["x"]["electrons"]["err"]
+muon_sigma | -1.3 | MU["comparison"]["x"]["sigmas"]
+muon_bin_sigma_max | 0.4 | max(abs(v) for v in MU["comparison"]["x"]["per_bin_sigmas"])
+muon_sigma_heights_max | 1.5 | max(abs(r["sigmas"]) for r in NO["muon_heights"])
+muon_corr_min | 0.97 | MU["measured_over_one_photon"]["overlap x 0.07 to 0.5"]["min"]
+muon_corr_max | 1.17 | MU["measured_over_one_photon"]["overlap x 0.07 to 0.5"]["max"]
+muon_corr_median | 1.04 | MU["measured_over_one_photon"]["overlap x 0.07 to 0.5"]["median"]
+# weights
+weights_x_min | 0.09 | min(W1("corrected"))
+weights_x_max | 0.26 | max(W1("corrected"))
+weights_simple_x | 0.08 | SI["all_x"][0]
+weights_xp_min | -0.02 | min(W1("corrected","xp"))
+weights_xp_max | 0.06 | max(W1("corrected","xp"))
+weights_smooth_full | 0.243 | WE["x"]["fitted_function"]["full"]["n"]
+weights_smooth_equal | 0.136 | WE["x"]["fitted_function"]["equal_weights"]["n"]
+raw_x_full | 0.293 | WE["x"]["uncorrected"]["full"]["n"]
+raw_x_min | -0.05 | min(W1("uncorrected") + [SI["uncorrected_x"][0]])
+raw_x_max | 0.29 | max(W1("uncorrected") + [SI["uncorrected_x"][0]])
+raw_bin_max | 0.59 | max(max(r["per_bin"]) for r in WE["x"]["uncorrected"].values())
+# variations
+variants | 50 | len(RO)
+variants_known_errors | 45 | len(PHYS)
+var_n_x_min | 0.11 | min(v["n_x"][0] for v in PHYS)
+var_n_x_max | 0.36 | max(v["n_x"][0] for v in PHYS)
+var_n_xp_min | -0.04 | min(v["n_xp"][0] for v in PHYS)
+var_n_xp_max | 0.16 | max(v["n_xp"][0] for v in PHYS)
+var_n_eff_min | 0.05 | min(v["n_eff"] for v in PHYS)
+var_n_eff_max | 0.29 | max(v["n_eff"] for v in PHYS)
+var_falling_min | 786 | min(v["delta_falling"] for v in PHYS)
+var_forced1_min | 507 | min(v["delta_forced_1"] for v in PHYS)
+var_forced05_min | 42 | min(v["delta_forced_05"] for v in PHYS)
+var_start_worst_pct | 0.1 | 100*max(v["start_worst"] for v in PHYS)
+steepest_n_x | 0.36 | RO["steepest"]["n_x"][0]
+steepest_n_xp | 0.16 | RO["steepest"]["n_xp"][0]
+steepest_forced1 | 759 | RO["steepest"]["delta_forced_1"]
+flattest_n_x | 0.16 | RO["flattest"]["n_x"][0]
+R0_n_x | 0.276 | RO["R_0"]["n_x"][0]
+R05_n_x | 0.231 | RO["R_05"]["n_x"][0]
+tails_free_falling | 798 | RO["tails_free"]["delta_falling"]
+tails_free_forced1 | 159 | RO["tails_free"]["delta_forced_1"]
+tails_free_factor_min | 2.2 | 1+RO["tails_free"]["nuisances_forced_1"]["radiated_part"][0]
+tails_free_factor_max | 9.1 | 1+RO["tails_free"]["nuisances_forced_1"]["radiated_part"][1]
+height_10_forced1 | 191 | RO["height_10pct"]["delta_forced_1"]
+height_free_forced1 | 48 | RO["height_free"]["delta_forced_1"]
+height_free_forced05 | 4 | RO["height_free"]["delta_forced_05"]
+height_free_low_pct | -61 | 100*RO["height_free"]["nuisances_forced_1"]["height"][0]
+height_free_high_pct | 37 | 100*RO["height_free"]["nuisances_forced_1"]["height"][1]
+all_free_falling | 9 | RO["everything_free"]["delta_falling"]
+all_free_forced1 | 7 | RO["everything_free"]["delta_forced_1"]
+O3_met_in | 19 | sum(v["n_low_x"][0] >= 0.5 and v["low_minus_all_sigma_x"] > 2 for v in LOWX)
+low_variants | 49 | len(LOWX)
+low_x_min | 0.18 | min(v["n_low_x"][0] for v in PHYS if "n_low_x" in v)
+low_x_max | 0.57 | max(v["n_low_x"][0] for v in PHYS if "n_low_x" in v)
+low_xp_max | 0.27 | max(v["n_low_xp"][0] for v in PHYS if "n_low_xp" in v)
+low_xp_sigma_max | 2.4 | max(v["low_minus_all_sigma_xp"] for v in RO.values() if "n_low_xp" in v)
+low_xp_above_2 | 7 | sum(v["low_minus_all_sigma_xp"] > 2 for v in RO.values() if "n_low_xp" in v)
+excess_sigma_max | 1.2 | max(SIG(v) for v in LOWX)
+excess_sigma_min | -3.4 | min(SIG(v) for v in LOWX)
+# scaling variable
+s125_n | 0.026 | VAR("s=1.25 M^2")["n"]
+s125_chi2 | 131 | VAR("s=1.25 M^2")["chi2"]
+s125_low | 0.028 | VAR("s=1.25 M^2")["n_low"]
+xi_n | 0.137 | VAR("xi")["n"]
+# other experiments
+fig1_best_min | 0.92 | min(NO["fig1_1968"]["predictions"]["best"])
+fig1_best_max | 0.95 | max(NO["fig1_1968"]["predictions"]["best"])
+fig1_falling_min | 0.31 | min(NO["fig1_1968"]["predictions"]["least bad falling"])
+fig1_falling_max | 0.35 | max(NO["fig1_1968"]["predictions"]["least bad falling"])
+height_1968_6 | 0.955 | HT["1968 corrected, 6 deg"]["mean"]
+height_1968_10 | 0.95 | HT["1968 corrected, 10 deg"]["mean"]
+height_1971_13 | 0.914 | HT["1971 uncorrected, 4 deg, 13 GeV"]["mean"]
+height_1971_20 | 0.933 | HT["1971 uncorrected, 4 deg, 20 GeV"]["mean"]
+height_nmc | 0.944 | HT["NMC, near an electron point"]["mean"]
+slope_1968_x | 0.041 | NO["slope_1968"]["x"]["n"]
+slope_1968_x_err | 0.032 | NO["slope_1968"]["x"]["err"]
+slope_1974_same_x | 0.117 | NO["slope_1968"]["x"]["n_1974_same_range"]
+slope_1968_xp | -0.034 | NO["slope_1968"]["xp"]["n"]
+# corner
+corner_points | 15 | SI["against_published"]["corner_points"]
+corner_rms_pct | 19 | 100*SI["against_published"]["corner_rms"]
+rest_points | 131 | SI["against_published"]["rest_points"]
+rest_rms_pct | 0.9 | 100*SI["against_published"]["rest_rms"]
+corner_worst_pct | 50 | 100*CO["base"]["corner"][2]
+corner_tail15_rms_pct | 8 | 100*CO["elastic_tail_p15"]["corner"][1]
+corner_both15_rms_pct | 3 | 100*CO["both_p15"]["corner"][1]
+# radiation as a disguise (disguise.py), example and figure values
+rad4_true_min | 3.45 | min(r["slope_true"] for r in DA if r["p"] == 4)
+rad4_true_max | 3.65 | max(r["slope_true"] for r in DA if r["p"] == 4)
+rad4_min | 1.19 | min(RAD([r for r in DA if r["p"] == 4]))
+rad4_max | 2.53 | max(RAD([r for r in DA if r["p"] == 4]))
+rad1_min | 0.78 | min(RAD([r for r in DA if r["slope_true"] >= 1]))
+rad4_share_pct | 84 | 100*next(r["radiated_share"] for r in DA if r["p"] == 4 and r["z"] == "xp")
+ex_Q2_lo | 3.4 | FV["example_bin"]["Q2"][0]
+ex_Q2_hi | 15.0 | FV["example_bin"]["Q2"][1]
+ex_fall | 1.36 | FV["example_bin"]["fall_of_F2"]
+ex_elastic | 216 | FV["example_bin"]["fall_of_elastic"]
+fig_best_6_lo | 0.90 | FV["spectra"]["nearly scaling (best)"]["6 deg"][0]
+fig_best_6_hi | 1.06 | FV["spectra"]["nearly scaling (best)"]["6 deg"][2]
+fig_best_20_lo | 0.92 | FV["spectra"]["nearly scaling (best)"]["20.6 deg"][0]
+fig_best_20_hi | 1.25 | FV["spectra"]["nearly scaling (best)"]["20.6 deg"][2]
+fig_one_20_hi | 2.4 | FV["spectra"]["falls with slope 1"]["20.6 deg"][2]
+fig_el_20_hi | 456 | FV["spectra"]["falls like elastic scattering"]["20.6 deg"][2]
+fig_el_6_lo | 0.13 | FV["spectra"]["falls like elastic scattering"]["6 deg"][0]
+muon_c_pct | 3.3 | 100*DI["muon_c_max"]
+muon_scan_low | -0.04 | min(q["n"] for q in DI["muon_scan"])
+# checks of the calculation
+gate2_points | 140 | G2["summary"]["W>=2, final/raw>0.5 (gate)"]["n"]
+digits_agree_pct | 99.8 | 100*SE["agreement"]
+digits_differ | 48 | len(SE["disagreements"])
+gate1_points | 17 | G1["passed"]["squared"]
+gate3_tail_pct | 13.9 | 100*G3[1]["miller"]["tail_share"]
+stein_rms_pct | 2.4 | 100*np.sqrt(np.mean([(q["miller_over_measured"]-1)**2 for q in ST]))
+peak_scaling | 0.97 | np.mean(PEAK(0))
+peak_elastic | 0.72 | np.mean(PEAK(4))
+peak_elastic_worst | 0.14 | min(PEAK(4))
+# bins, scans and the rest of the text
+one_pass_worst_pct | 173 | 100*max(v["max_diff"] for v in LIT)
+low_same | 0.03 | scan("x",0.2)["err"]
+low_err_xp_all | 0.016 | LO["all_xp"]["err"]
+n_T03_x | 0.263 | scan("x",0.3)["n"]
+n_T05_x | 0.237 | scan("x",0.5)["n"]
+slope_1968_xp_err | 0.033 | NO["slope_1968"]["xp"]["err"]
+fall_min_height | 48 | RO["height_free"]["delta_forced_1"]
+pub_n | 0.248 | UN["n_published_corrected"]
+our_n | 0.255 | IT["p=0"]["n"]
+corner_mean_pct | 15 | 100*CO["base"]["corner"][0]
+O3_short_abs | 2.0 | -min(SIG(v) for v in LOWX if v["n_low_x"][0] >= 0.5 and v["low_minus_all_sigma_x"] > 2)
+# after the first review
+fam_count | 14 | len(FA)
+fam_others | 13 | len(FA)-1
+fam_xp | 11 | len(FXP)
+fam_x | 3 | len(FX)
+fam_lo_min | 0.13 | min(r["own_range"][0] for r in FXP)
+fam_lo_max | 0.14 | max(r["own_range"][0] for r in FXP)
+fam_hi_min | 0.28 | min(r["own_range"][1] for r in FXP)
+fam_hi_max | 0.32 | max(r["own_range"][1] for r in FXP)
+fam_x_lo | 0.07 | min(r["own_range"][0] for r in FX)
+fam_x_hi | 0.27 | max(r["own_range"][1] for r in FX)
+fam_x_chi_min | 146 | min(r["chi2"] for r in FX)
+fam_x_chi_max | 155 | max(r["chi2"] for r in FX)
+fam_half_min | 90 | min(r["delta"]["0.5"] for r in FA.values())
+fam_one_min | 799 | min(r["delta"]["1.0"] for r in FA.values())
+flat_p0_x | 200 | (FA["shape_in_x_flat"]["p0_chi2"]-A[0]["chi2"])/FW["main"]["s2"]
+flat_p0_xp | 12 | (FA["damping_flat"]["p0_chi2"]-A[0]["chi2"])/FW["main"]["s2"]
+sim_best_n | 0.23 | SB["true_n"]
+sim_one_n | 0.98 | S1["true_n"]
+sim_95 | 3.7 | max(SB["delta_95"], S1["delta_95"])
+sim_max | 8.5 | max(SB["delta_max"], S1["delta_max"])
+pair_raw_a | 66900 | R1["pair"]["raw"][0]
+pair_raw_b | 223 | R1["pair"]["raw"][1]
+pair_Q2_a | 3.4 | R1["pair"]["Q2"][0]
+pair_Q2_b | 13.6 | R1["pair"]["Q2"][1]
+pair_ratio_raw | 300 | R1["pair"]["ratio_raw"]
+pair_F2 | 1.01 | R1["pair"]["ratio_F2_uncorrected"]
+pair_err | 0.03 | R1["pair"]["error_of_ratio"]
+pair_ff | 150 | R1["pair"]["ratio_form_factors"]
+D_min | 0.93 | R1["D"]["range"][0]
+D_slope | -0.02 | R1["D"]["mean_slope"]
+cnt_x | 138 | R1["counts"]["bins"]["x"]["in_bins"]
+cnt_xp | 139 | R1["counts"]["bins"]["xp"]["in_bins"]
+cnt_dof_x | 128 | LO["all_x"]["dof"]
+cnt_dof_xp | 129 | LO["all_xp"]["dof"]
+step_diff | 0.23 | R1["step"]["diff"]
+step_err | 0.03 | R1["step"]["diff_err"]
+step_rho | 0.47 | R1["step"]["correlation"]
+step_scale | 1.9 | R1["step"]["scale"]
+step_scaled | 4.0 | R1["step"]["sigmas_scaled"]
+step_exact | 0.22 | R1["step"]["exact_step"]
+step_used | 49 | R1["step"]["used"]
+raw_bin_max_full | 0.56 | max(WE["x"]["uncorrected"]["full"]["per_bin"])
+muon_sigma_abs | 1.3 | abs(MU["comparison"]["x"]["sigmas"])
+mu_points | 32 | MU["comparison"]["x"]["muons"]["points"]
+mu_90 | 20 | NM["points_by_energy"]["90"]
+mu_120 | 12 | NM["points_by_energy"]["120"]
+mu_undone | 0.011 | NM["variants"]["shifts undone, large-angle trigger"]["n"]
+mu_undone_err | 0.038 | NM["variants"]["shifts undone, large-angle trigger"]["err"]
+mu_undone_sigma | 1.1 | abs(NM["variants"]["shifts undone, large-angle trigger"]["sigmas"])
+mu_free | -0.010 | NM["variants"]["shifts undone, height free"]["n"]
+mu_free_err | 0.038 | NM["variants"]["shifts undone, height free"]["err"]
+mu_free_sigma | 1.5 | abs(NM["variants"]["shifts undone, height free"]["sigmas"])
+mu_R | 0.002 | NM["variants"]["R = 0.18"]["n"]

@@ -1,0 +1,401 @@
+{
+ "nmc_column": {
+  "row": {
+   "x": 0.0348,
+   "Q2": 1.76,
+   "y": 0.309,
+   "sigma_meas": 6.482e-07,
+   "R": 0.108,
+   "F2": 0.3306,
+   "E": 90.0
+  },
+  "one_photon_b_per_GeV2": 5.86220506304975e-07,
+  "measured_over_one_photon": 1.1057272699068306
+ },
+ "reach": [
+  {
+   "theta_deg": 6.0,
+   "E_GeV": 7,
+   "W_GeV": 2,
+   "Eprime_GeV": 5.13,
+   "Q2_GeV2": 0.39,
+   "x": 0.112
+  },
+  {
+   "theta_deg": 6.0,
+   "E_GeV": 7,
+   "W_GeV": 3,
+   "Eprime_GeV": 2.57,
+   "Q2_GeV2": 0.2,
+   "x": 0.024
+  },
+  {
+   "theta_deg": 6.0,
+   "E_GeV": 13.5,
+   "W_GeV": 2,
+   "Eprime_GeV": 10.97,
+   "Q2_GeV2": 1.62,
+   "x": 0.342
+  },
+  {
+   "theta_deg": 6.0,
+   "E_GeV": 13.5,
+   "W_GeV": 3,
+   "Eprime_GeV": 8.5,
+   "Q2_GeV2": 1.26,
+   "x": 0.134
+  },
+  {
+   "theta_deg": 6.0,
+   "E_GeV": 13.5,
+   "W_GeV": 4,
+   "Eprime_GeV": 5.05,
+   "Q2_GeV2": 0.75,
+   "x": 0.047
+  },
+  {
+   "theta_deg": 6.0,
+   "E_GeV": 16,
+   "W_GeV": 2,
+   "Eprime_GeV": 13.11,
+   "Q2_GeV2": 2.3,
+   "x": 0.424
+  },
+  {
+   "theta_deg": 6.0,
+   "E_GeV": 16,
+   "W_GeV": 3,
+   "Eprime_GeV": 10.68,
+   "Q2_GeV2": 1.87,
+   "x": 0.187
+  },
+  {
+   "theta_deg": 6.0,
+   "E_GeV": 16,
+   "W_GeV": 4,
+   "Eprime_GeV": 7.26,
+   "Q2_GeV2": 1.27,
+   "x": 0.078
+  },
+  {
+   "theta_deg": 6.0,
+   "E_GeV": 16,
+   "W_GeV": 5,
+   "Eprime_GeV": 2.88,
+   "Q2_GeV2": 0.5,
+   "x": 0.02
+  },
+  {
+   "theta_deg": 6.0,
+   "E_GeV": 19.5,
+   "W_GeV": 2,
+   "Eprime_GeV": 16.01,
+   "Q2_GeV2": 3.42,
+   "x": 0.523
+  },
+  {
+   "theta_deg": 6.0,
+   "E_GeV": 19.5,
+   "W_GeV": 3,
+   "Eprime_GeV": 13.62,
+   "Q2_GeV2": 2.91,
+   "x": 0.264
+  },
+  {
+   "theta_deg": 6.0,
+   "E_GeV": 19.5,
+   "W_GeV": 4,
+   "Eprime_GeV": 10.27,
+   "Q2_GeV2": 2.19,
+   "x": 0.127
+  },
+  {
+   "theta_deg": 6.0,
+   "E_GeV": 19.5,
+   "W_GeV": 5,
+   "Eprime_GeV": 5.97,
+   "Q2_GeV2": 1.27,
+   "x": 0.05
+  },
+  {
+   "theta_deg": 10.0,
+   "E_GeV": 19.5,
+   "W_GeV": 2,
+   "Eprime_GeV": 13.56,
+   "Q2_GeV2": 8.03,
+   "x": 0.72
+  },
+  {
+   "theta_deg": 10.0,
+   "E_GeV": 19.5,
+   "W_GeV": 3,
+   "Eprime_GeV": 11.53,
+   "Q2_GeV2": 6.83,
+   "x": 0.457
+  },
+  {
+   "theta_deg": 10.0,
+   "E_GeV": 19.5,
+   "W_GeV": 4,
+   "Eprime_GeV": 8.7,
+   "Q2_GeV2": 5.15,
+   "x": 0.254
+  },
+  {
+   "theta_deg": 10.0,
+   "E_GeV": 19.5,
+   "W_GeV": 5,
+   "Eprime_GeV": 5.05,
+   "Q2_GeV2": 2.99,
+   "x": 0.11
+  },
+  {
+   "theta_deg": 15.0,
+   "E_GeV": 13.3,
+   "W_GeV": 2,
+   "Eprime_GeV": 7.85,
+   "Q2_GeV2": 7.11,
+   "x": 0.695
+  },
+  {
+   "theta_deg": 15.0,
+   "E_GeV": 13.3,
+   "W_GeV": 3,
+   "Eprime_GeV": 6.05,
+   "Q2_GeV2": 5.48,
+   "x": 0.403
+  },
+  {
+   "theta_deg": 15.0,
+   "E_GeV": 13.3,
+   "W_GeV": 4,
+   "Eprime_GeV": 3.54,
+   "Q2_GeV2": 3.2,
+   "x": 0.175
+  },
+  {
+   "theta_deg": 15.0,
+   "E_GeV": 16,
+   "W_GeV": 2,
+   "Eprime_GeV": 9.07,
+   "Q2_GeV2": 9.89,
+   "x": 0.76
+  },
+  {
+   "theta_deg": 15.0,
+   "E_GeV": 16,
+   "W_GeV": 3,
+   "Eprime_GeV": 7.38,
+   "Q2_GeV2": 8.05,
+   "x": 0.498
+  },
+  {
+   "theta_deg": 15.0,
+   "E_GeV": 16,
+   "W_GeV": 4,
+   "Eprime_GeV": 5.02,
+   "Q2_GeV2": 5.48,
+   "x": 0.266
+  },
+  {
+   "theta_deg": 15.0,
+   "E_GeV": 16,
+   "W_GeV": 5,
+   "Eprime_GeV": 1.99,
+   "Q2_GeV2": 2.17,
+   "x": 0.083
+  },
+  {
+   "theta_deg": 15.0,
+   "E_GeV": 19.5,
+   "W_GeV": 2,
+   "Eprime_GeV": 10.44,
+   "Q2_GeV2": 13.88,
+   "x": 0.816
+  },
+  {
+   "theta_deg": 15.0,
+   "E_GeV": 19.5,
+   "W_GeV": 3,
+   "Eprime_GeV": 8.88,
+   "Q2_GeV2": 11.8,
+   "x": 0.592
+  },
+  {
+   "theta_deg": 15.0,
+   "E_GeV": 19.5,
+   "W_GeV": 4,
+   "Eprime_GeV": 6.7,
+   "Q2_GeV2": 8.9,
+   "x": 0.371
+  },
+  {
+   "theta_deg": 15.0,
+   "E_GeV": 19.5,
+   "W_GeV": 5,
+   "Eprime_GeV": 3.89,
+   "Q2_GeV2": 5.17,
+   "x": 0.177
+  },
+  {
+   "theta_deg": 18.0,
+   "E_GeV": 6.5,
+   "W_GeV": 2,
+   "Eprime_GeV": 3.61,
+   "Q2_GeV2": 2.3,
+   "x": 0.424
+  },
+  {
+   "theta_deg": 18.0,
+   "E_GeV": 6.5,
+   "W_GeV": 3,
+   "Eprime_GeV": 1.62,
+   "Q2_GeV2": 1.03,
+   "x": 0.113
+  },
+  {
+   "theta_deg": 18.0,
+   "E_GeV": 10.4,
+   "W_GeV": 2,
+   "Eprime_GeV": 5.66,
+   "Q2_GeV2": 5.77,
+   "x": 0.649
+  },
+  {
+   "theta_deg": 18.0,
+   "E_GeV": 10.4,
+   "W_GeV": 3,
+   "Eprime_GeV": 3.94,
+   "Q2_GeV2": 4.01,
+   "x": 0.33
+  },
+  {
+   "theta_deg": 18.0,
+   "E_GeV": 10.4,
+   "W_GeV": 4,
+   "Eprime_GeV": 1.52,
+   "Q2_GeV2": 1.55,
+   "x": 0.093
+  },
+  {
+   "theta_deg": 18.0,
+   "E_GeV": 13.3,
+   "W_GeV": 2,
+   "Eprime_GeV": 6.87,
+   "Q2_GeV2": 8.95,
+   "x": 0.741
+  },
+  {
+   "theta_deg": 18.0,
+   "E_GeV": 13.3,
+   "W_GeV": 3,
+   "Eprime_GeV": 5.3,
+   "Q2_GeV2": 6.9,
+   "x": 0.459
+  },
+  {
+   "theta_deg": 18.0,
+   "E_GeV": 13.3,
+   "W_GeV": 4,
+   "Eprime_GeV": 3.1,
+   "Q2_GeV2": 4.03,
+   "x": 0.21
+  },
+  {
+   "theta_deg": 18.0,
+   "E_GeV": 16,
+   "W_GeV": 2,
+   "Eprime_GeV": 7.82,
+   "Q2_GeV2": 12.24,
+   "x": 0.797
+  },
+  {
+   "theta_deg": 18.0,
+   "E_GeV": 16,
+   "W_GeV": 3,
+   "Eprime_GeV": 6.36,
+   "Q2_GeV2": 9.97,
+   "x": 0.551
+  },
+  {
+   "theta_deg": 18.0,
+   "E_GeV": 16,
+   "W_GeV": 4,
+   "Eprime_GeV": 4.33,
+   "Q2_GeV2": 6.78,
+   "x": 0.31
+  },
+  {
+   "theta_deg": 18.0,
+   "E_GeV": 16,
+   "W_GeV": 5,
+   "Eprime_GeV": 1.72,
+   "Q2_GeV2": 2.69,
+   "x": 0.1
+  },
+  {
+   "theta_deg": 18.0,
+   "E_GeV": 19.5,
+   "W_GeV": 2,
+   "Eprime_GeV": 8.84,
+   "Q2_GeV2": 16.88,
+   "x": 0.844
+  },
+  {
+   "theta_deg": 18.0,
+   "E_GeV": 19.5,
+   "W_GeV": 3,
+   "Eprime_GeV": 7.52,
+   "Q2_GeV2": 14.36,
+   "x": 0.639
+  },
+  {
+   "theta_deg": 18.0,
+   "E_GeV": 19.5,
+   "W_GeV": 4,
+   "Eprime_GeV": 5.67,
+   "Q2_GeV2": 10.83,
+   "x": 0.417
+  },
+  {
+   "theta_deg": 18.0,
+   "E_GeV": 19.5,
+   "W_GeV": 5,
+   "Eprime_GeV": 3.3,
+   "Q2_GeV2": 6.29,
+   "x": 0.207
+  },
+  {
+   "theta_deg": 20.6,
+   "E_GeV": 19.5,
+   "W_GeV": 2,
+   "Eprime_GeV": 7.66,
+   "Q2_GeV2": 19.1,
+   "x": 0.86
+  },
+  {
+   "theta_deg": 20.6,
+   "E_GeV": 19.5,
+   "W_GeV": 3,
+   "Eprime_GeV": 6.52,
+   "Q2_GeV2": 16.25,
+   "x": 0.667
+  },
+  {
+   "theta_deg": 20.6,
+   "E_GeV": 19.5,
+   "W_GeV": 4,
+   "Eprime_GeV": 4.91,
+   "Q2_GeV2": 12.25,
+   "x": 0.448
+  },
+  {
+   "theta_deg": 20.6,
+   "E_GeV": 19.5,
+   "W_GeV": 5,
+   "Eprime_GeV": 2.85,
+   "Q2_GeV2": 7.12,
+   "x": 0.228
+  }
+ ]
+}

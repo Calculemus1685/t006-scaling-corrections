@@ -1,0 +1,1442 @@
+{
+ "points_main": {
+  "printed": "141",
+  "value": 141.0,
+  "source": "FW[\"main\"][\"points\"]",
+  "ok": true
+ },
+ "points_all": {
+  "printed": "156",
+  "value": 156.0,
+  "source": "SI[\"counts\"][\"points\"]",
+  "ok": true
+ },
+ "digits_read": {
+  "printed": "24990",
+  "value": 24990.0,
+  "source": "SE[\"digits\"]",
+  "ok": true
+ },
+ "gate2_rms_pct": {
+  "printed": "2.05",
+  "value": 2.0500000000000003,
+  "source": "100*G2[\"summary\"][\"W>=2, final/raw>0.5 (gate)\"][\"miller\"][\"rms\"]",
+  "ok": true
+ },
+ "published_factor_min": {
+  "printed": "0.18",
+  "value": 0.18,
+  "source": "SI[\"counts\"][\"published_factor\"][0]",
+  "ok": true
+ },
+ "published_factor_max": {
+  "printed": "1.36",
+  "value": 1.36,
+  "source": "SI[\"counts\"][\"published_factor\"][1]",
+  "ok": true
+ },
+ "published_points": {
+  "printed": "146",
+  "value": 146.0,
+  "source": "SI[\"counts\"][\"published_points\"]",
+  "ok": true
+ },
+ "published_below_08": {
+  "printed": "29",
+  "value": 29.0,
+  "source": "SI[\"counts\"][\"published_below_08\"]",
+  "ok": true
+ },
+ "published_near_1": {
+  "printed": "21",
+  "value": 21.0,
+  "source": "SI[\"counts\"][\"published_near_1\"]",
+  "ok": true
+ },
+ "published_near_1_T02": {
+  "printed": "20",
+  "value": 20.0,
+  "source": "SI[\"counts\"][\"published_near_1_T_above_02\"]",
+  "ok": true
+ },
+ "elastic_share_max_pct": {
+  "printed": "61",
+  "value": 61.0,
+  "source": "100*SI[\"counts\"][\"elastic_share_max\"]",
+  "ok": true
+ },
+ "T_max": {
+  "printed": "0.80",
+  "value": 0.804,
+  "source": "SI[\"counts\"][\"T_max\"]",
+  "ok": true
+ },
+ "T_median": {
+  "printed": "0.26",
+  "value": 0.256,
+  "source": "SI[\"counts\"][\"T_median\"]",
+  "ok": true
+ },
+ "T_above_half": {
+  "printed": "25",
+  "value": 25.0,
+  "source": "SI[\"counts\"][\"T_gt_05\"]",
+  "ok": true
+ },
+ "T_above_half_6deg": {
+  "printed": "13",
+  "value": 13.0,
+  "source": "SI[\"counts\"][\"T_gt_05_at_6deg\"]",
+  "ok": true
+ },
+ "T_above_half_main": {
+  "printed": "15",
+  "value": 15.0,
+  "source": "SI[\"counts\"][\"T_gt_05_in_main\"]",
+  "ok": true
+ },
+ "T_above_half_scaling": {
+  "printed": "15",
+  "value": 15.0,
+  "source": "LO[\"T\"][\"above_half_scaling\"]",
+  "ok": true
+ },
+ "T_below_02": {
+  "printed": "58",
+  "value": 58.0,
+  "source": "SI[\"counts\"][\"T_le_02\"]",
+  "ok": true
+ },
+ "T_below_02_xmin": {
+  "printed": "0.39",
+  "value": 0.393,
+  "source": "SI[\"counts\"][\"x_min_T_le_02\"]",
+  "ok": true
+ },
+ "power_right_0": {
+  "printed": "100",
+  "value": 100.0,
+  "source": "VE[\"power\"][\"right\"][0]",
+  "ok": true
+ },
+ "power_right_1": {
+  "printed": "100",
+  "value": 100.0,
+  "source": "VE[\"power\"][\"right\"][1]",
+  "ok": true
+ },
+ "chi2_best": {
+  "printed": "138.8",
+  "value": 138.76,
+  "source": "A[0][\"chi2\"]",
+  "ok": true
+ },
+ "dof_best": {
+  "printed": "132",
+  "value": 132.0,
+  "source": "FW[\"main\"][\"dof\"]",
+  "ok": true
+ },
+ "n_eff_best": {
+  "printed": "0.229",
+  "value": 0.229,
+  "source": "A[0][\"n_eff\"]",
+  "ok": true
+ },
+ "chi2_p0": {
+  "printed": "148.5",
+  "value": 148.54,
+  "source": "get(\"0\")[\"chi2\"]",
+  "ok": true
+ },
+ "delta_p0": {
+  "printed": "9.3",
+  "value": 9.3,
+  "source": "get(\"0\")[\"delta\"]",
+  "ok": true
+ },
+ "delta_p0_x": {
+  "printed": "194",
+  "value": 193.63,
+  "source": "get(\"0\",\"x\")[\"delta\"]",
+  "ok": true
+ },
+ "delta_falling_min": {
+  "printed": "2507",
+  "value": 2506.79,
+  "source": "min(r[\"delta\"] for r in FAR)",
+  "ok": true
+ },
+ "chi2_falling_min": {
+  "printed": "2774",
+  "value": 2773.93,
+  "source": "min(r[\"chi2\"] for r in FAR)",
+  "ok": true
+ },
+ "delta_forced_1": {
+  "printed": "967",
+  "value": 966.74,
+  "source": "lim(1.0)[\"delta\"]",
+  "ok": true
+ },
+ "chi2_forced_1": {
+  "printed": "1155",
+  "value": 1154.8,
+  "source": "lim(1.0)[\"chi2\"]",
+  "ok": true
+ },
+ "delta_forced_05": {
+  "printed": "102",
+  "value": 102.33,
+  "source": "lim(0.5)[\"delta\"]",
+  "ok": true
+ },
+ "delta_forced_01": {
+  "printed": "17",
+  "value": 17.18,
+  "source": "lim(0.1)[\"delta\"]",
+  "ok": true
+ },
+ "delta_forced_015": {
+  "printed": "6.0",
+  "value": 5.98,
+  "source": "lim(0.15)[\"delta\"]",
+  "ok": true
+ },
+ "delta_forced_03": {
+  "printed": "5.6",
+  "value": 5.59,
+  "source": "lim(0.3)[\"delta\"]",
+  "ok": true
+ },
+ "delta_forced_035": {
+  "printed": "18",
+  "value": 17.57,
+  "source": "lim(0.35)[\"delta\"]",
+  "ok": true
+ },
+ "n_elastic": {
+  "printed": "3.35",
+  "value": 3.35,
+  "source": "NO[\"elastic\"]",
+  "ok": true
+ },
+ "n_common_x": {
+  "printed": "0.256",
+  "value": 0.2562825867252403,
+  "source": "LO[\"all_x\"][\"n\"]",
+  "ok": true
+ },
+ "n_common_x_err": {
+  "printed": "0.016",
+  "value": 0.01563397946752774,
+  "source": "LO[\"all_x\"][\"err\"]",
+  "ok": true
+ },
+ "n_common_x_chi2": {
+  "printed": "481",
+  "value": 481.4063458013322,
+  "source": "LO[\"all_x\"][\"chi2\"]",
+  "ok": true
+ },
+ "n_common_xp": {
+  "printed": "0.057",
+  "value": 0.057251778840164955,
+  "source": "LO[\"all_xp\"][\"n\"]",
+  "ok": true
+ },
+ "n_common_xp_chi2": {
+  "printed": "157",
+  "value": 157.42168405151085,
+  "source": "LO[\"all_xp\"][\"chi2\"]",
+  "ok": true
+ },
+ "bin_min": {
+  "printed": "-0.06",
+  "value": -0.058,
+  "source": "min(q[\"n\"] for q in LO[\"all_x\"][\"per_bin\"])",
+  "ok": true
+ },
+ "bin_max": {
+  "printed": "0.58",
+  "value": 0.581,
+  "source": "max(q[\"n\"] for q in LO[\"all_x\"][\"per_bin\"])",
+  "ok": true
+ },
+ "bin_max_xp": {
+  "printed": "0.21",
+  "value": 0.21,
+  "source": "max(q[\"n\"] for q in LO[\"all_xp\"][\"per_bin\"])",
+  "ok": true
+ },
+ "start_worst_pct": {
+  "printed": "0.1",
+  "value": 0.10300000000000001,
+  "source": "100*max(v[\"max_diff\"] for v in IT.values())",
+  "ok": true
+ },
+ "rounds_min": {
+  "printed": "4",
+  "value": 4.0,
+  "source": "min(v[\"rounds\"] for v in IT.values())",
+  "ok": true
+ },
+ "rounds_max": {
+  "printed": "9",
+  "value": 9.0,
+  "source": "max(v[\"rounds\"] for v in IT.values())",
+  "ok": true
+ },
+ "first_round_p4_pct": {
+  "printed": "40",
+  "value": 40.01,
+  "source": "100*IT[\"p=4\"][\"first_round\"][\"median_diff\"]",
+  "ok": true
+ },
+ "one_pass_min": {
+  "printed": "0.10",
+  "value": 0.1033,
+  "source": "min(v[\"n\"] for v in LIT)",
+  "ok": true
+ },
+ "one_pass_max": {
+  "printed": "0.32",
+  "value": 0.3154,
+  "source": "max(v[\"n\"] for v in LIT)",
+  "ok": true
+ },
+ "one_pass_firm": {
+  "printed": "86",
+  "value": 86.0,
+  "source": "UN[\"firm_points\"][\"points\"]",
+  "ok": true
+ },
+ "one_pass_of": {
+  "printed": "115",
+  "value": 115.0,
+  "source": "UN[\"firm_points\"][\"of\"]",
+  "ok": true
+ },
+ "firm_n_min": {
+  "printed": "0.241",
+  "value": 0.2406,
+  "source": "min(v for k, v in UN[\"firm_points\"][\"n\"].items() if \"wide\" not in k and \"peaking\" not in k)",
+  "ok": true
+ },
+ "firm_n_max": {
+  "printed": "0.242",
+  "value": 0.2423,
+  "source": "max(v for k, v in UN[\"firm_points\"][\"n\"].items() if \"wide\" not in k and \"peaking\" not in k)",
+  "ok": true
+ },
+ "firm_n_iterated": {
+  "printed": "0.23",
+  "value": 0.2268,
+  "source": "UN[\"firm_points\"][\"n_iterated\"]",
+  "ok": true
+ },
+ "low_n_x": {
+  "printed": "0.490",
+  "value": 0.49,
+  "source": "scan(\"x\",0.2)[\"n\"]",
+  "ok": true
+ },
+ "low_n_x_err": {
+  "printed": "0.034",
+  "value": 0.034,
+  "source": "scan(\"x\",0.2)[\"err\"]",
+  "ok": true
+ },
+ "low_sigma_x": {
+  "printed": "7.7",
+  "value": 7.73,
+  "source": "scan(\"x\",0.2)[\"sigmas\"]",
+  "ok": true
+ },
+ "low_exact": {
+  "printed": "0.431",
+  "value": 0.431,
+  "source": "scan(\"x\",0.2)[\"exact_xprime\"][\"n\"]",
+  "ok": true
+ },
+ "low_exact_all": {
+  "printed": "0.212",
+  "value": 0.212,
+  "source": "scan(\"x\",0.2)[\"exact_xprime\"][\"n_all\"]",
+  "ok": true
+ },
+ "low_excess_sigma": {
+  "printed": "0.4",
+  "value": 0.44,
+  "source": "scan(\"x\",0.2)[\"exact_xprime\"][\"sigmas\"]",
+  "ok": true
+ },
+ "low_n_xp": {
+  "printed": "0.132",
+  "value": 0.132,
+  "source": "scan(\"xp\",0.2)[\"n\"]",
+  "ok": true
+ },
+ "low_n_xp_err": {
+  "printed": "0.046",
+  "value": 0.046,
+  "source": "scan(\"xp\",0.2)[\"err\"]",
+  "ok": true
+ },
+ "low_sigma_xp": {
+  "printed": "1.7",
+  "value": 1.71,
+  "source": "scan(\"xp\",0.2)[\"sigmas\"]",
+  "ok": true
+ },
+ "muon_n": {
+  "printed": "0.003",
+  "value": 0.003,
+  "source": "MU[\"comparison\"][\"x\"][\"muons\"][\"n\"]",
+  "ok": true
+ },
+ "muon_err": {
+  "printed": "0.038",
+  "value": 0.038,
+  "source": "MU[\"comparison\"][\"x\"][\"muons\"][\"err\"]",
+  "ok": true
+ },
+ "muon_el_n": {
+  "printed": "0.073",
+  "value": 0.073,
+  "source": "MU[\"comparison\"][\"x\"][\"electrons\"][\"n\"]",
+  "ok": true
+ },
+ "muon_el_err": {
+  "printed": "0.041",
+  "value": 0.041,
+  "source": "MU[\"comparison\"][\"x\"][\"electrons\"][\"err\"]",
+  "ok": true
+ },
+ "muon_sigma": {
+  "printed": "-1.3",
+  "value": -1.26,
+  "source": "MU[\"comparison\"][\"x\"][\"sigmas\"]",
+  "ok": true
+ },
+ "muon_bin_sigma_max": {
+  "printed": "0.4",
+  "value": 0.43,
+  "source": "max(abs(v) for v in MU[\"comparison\"][\"x\"][\"per_bin_sigmas\"])",
+  "ok": true
+ },
+ "muon_sigma_heights_max": {
+  "printed": "1.5",
+  "value": 1.46,
+  "source": "max(abs(r[\"sigmas\"]) for r in NO[\"muon_heights\"])",
+  "ok": true
+ },
+ "muon_corr_min": {
+  "printed": "0.97",
+  "value": 0.9701,
+  "source": "MU[\"measured_over_one_photon\"][\"overlap x 0.07 to 0.5\"][\"min\"]",
+  "ok": true
+ },
+ "muon_corr_max": {
+  "printed": "1.17",
+  "value": 1.1655,
+  "source": "MU[\"measured_over_one_photon\"][\"overlap x 0.07 to 0.5\"][\"max\"]",
+  "ok": true
+ },
+ "muon_corr_median": {
+  "printed": "1.04",
+  "value": 1.0407,
+  "source": "MU[\"measured_over_one_photon\"][\"overlap x 0.07 to 0.5\"][\"median\"]",
+  "ok": true
+ },
+ "weights_x_min": {
+  "printed": "0.09",
+  "value": 0.087,
+  "source": "min(W1(\"corrected\"))",
+  "ok": true
+ },
+ "weights_x_max": {
+  "printed": "0.26",
+  "value": 0.256,
+  "source": "max(W1(\"corrected\"))",
+  "ok": true
+ },
+ "weights_simple_x": {
+  "printed": "0.08",
+  "value": 0.077,
+  "source": "SI[\"all_x\"][0]",
+  "ok": true
+ },
+ "weights_xp_min": {
+  "printed": "-0.02",
+  "value": -0.022,
+  "source": "min(W1(\"corrected\",\"xp\"))",
+  "ok": true
+ },
+ "weights_xp_max": {
+  "printed": "0.06",
+  "value": 0.057,
+  "source": "max(W1(\"corrected\",\"xp\"))",
+  "ok": true
+ },
+ "weights_smooth_full": {
+  "printed": "0.243",
+  "value": 0.243,
+  "source": "WE[\"x\"][\"fitted_function\"][\"full\"][\"n\"]",
+  "ok": true
+ },
+ "weights_smooth_equal": {
+  "printed": "0.136",
+  "value": 0.136,
+  "source": "WE[\"x\"][\"fitted_function\"][\"equal_weights\"][\"n\"]",
+  "ok": true
+ },
+ "raw_x_full": {
+  "printed": "0.293",
+  "value": 0.293,
+  "source": "WE[\"x\"][\"uncorrected\"][\"full\"][\"n\"]",
+  "ok": true
+ },
+ "raw_x_min": {
+  "printed": "-0.05",
+  "value": -0.052,
+  "source": "min(W1(\"uncorrected\") + [SI[\"uncorrected_x\"][0]])",
+  "ok": true
+ },
+ "raw_x_max": {
+  "printed": "0.29",
+  "value": 0.293,
+  "source": "max(W1(\"uncorrected\") + [SI[\"uncorrected_x\"][0]])",
+  "ok": true
+ },
+ "raw_bin_max": {
+  "printed": "0.59",
+  "value": 0.592,
+  "source": "max(max(r[\"per_bin\"]) for r in WE[\"x\"][\"uncorrected\"].values())",
+  "ok": true
+ },
+ "variants": {
+  "printed": "50",
+  "value": 50.0,
+  "source": "len(RO)",
+  "ok": true
+ },
+ "variants_known_errors": {
+  "printed": "45",
+  "value": 45.0,
+  "source": "len(PHYS)",
+  "ok": true
+ },
+ "var_n_x_min": {
+  "printed": "0.11",
+  "value": 0.107,
+  "source": "min(v[\"n_x\"][0] for v in PHYS)",
+  "ok": true
+ },
+ "var_n_x_max": {
+  "printed": "0.36",
+  "value": 0.358,
+  "source": "max(v[\"n_x\"][0] for v in PHYS)",
+  "ok": true
+ },
+ "var_n_xp_min": {
+  "printed": "-0.04",
+  "value": -0.044,
+  "source": "min(v[\"n_xp\"][0] for v in PHYS)",
+  "ok": true
+ },
+ "var_n_xp_max": {
+  "printed": "0.16",
+  "value": 0.157,
+  "source": "max(v[\"n_xp\"][0] for v in PHYS)",
+  "ok": true
+ },
+ "var_n_eff_min": {
+  "printed": "0.05",
+  "value": 0.047,
+  "source": "min(v[\"n_eff\"] for v in PHYS)",
+  "ok": true
+ },
+ "var_n_eff_max": {
+  "printed": "0.29",
+  "value": 0.285,
+  "source": "max(v[\"n_eff\"] for v in PHYS)",
+  "ok": true
+ },
+ "var_falling_min": {
+  "printed": "786",
+  "value": 786.0,
+  "source": "min(v[\"delta_falling\"] for v in PHYS)",
+  "ok": true
+ },
+ "var_forced1_min": {
+  "printed": "507",
+  "value": 507.0,
+  "source": "min(v[\"delta_forced_1\"] for v in PHYS)",
+  "ok": true
+ },
+ "var_forced05_min": {
+  "printed": "42",
+  "value": 42.0,
+  "source": "min(v[\"delta_forced_05\"] for v in PHYS)",
+  "ok": true
+ },
+ "var_start_worst_pct": {
+  "printed": "0.1",
+  "value": 0.12,
+  "source": "100*max(v[\"start_worst\"] for v in PHYS)",
+  "ok": true
+ },
+ "steepest_n_x": {
+  "printed": "0.36",
+  "value": 0.358,
+  "source": "RO[\"steepest\"][\"n_x\"][0]",
+  "ok": true
+ },
+ "steepest_n_xp": {
+  "printed": "0.16",
+  "value": 0.157,
+  "source": "RO[\"steepest\"][\"n_xp\"][0]",
+  "ok": true
+ },
+ "steepest_forced1": {
+  "printed": "759",
+  "value": 759.0,
+  "source": "RO[\"steepest\"][\"delta_forced_1\"]",
+  "ok": true
+ },
+ "flattest_n_x": {
+  "printed": "0.16",
+  "value": 0.16,
+  "source": "RO[\"flattest\"][\"n_x\"][0]",
+  "ok": true
+ },
+ "R0_n_x": {
+  "printed": "0.276",
+  "value": 0.276,
+  "source": "RO[\"R_0\"][\"n_x\"][0]",
+  "ok": true
+ },
+ "R05_n_x": {
+  "printed": "0.231",
+  "value": 0.231,
+  "source": "RO[\"R_05\"][\"n_x\"][0]",
+  "ok": true
+ },
+ "tails_free_falling": {
+  "printed": "798",
+  "value": 798.0,
+  "source": "RO[\"tails_free\"][\"delta_falling\"]",
+  "ok": true
+ },
+ "tails_free_forced1": {
+  "printed": "159",
+  "value": 159.0,
+  "source": "RO[\"tails_free\"][\"delta_forced_1\"]",
+  "ok": true
+ },
+ "tails_free_factor_min": {
+  "printed": "2.2",
+  "value": 2.21,
+  "source": "1+RO[\"tails_free\"][\"nuisances_forced_1\"][\"radiated_part\"][0]",
+  "ok": true
+ },
+ "tails_free_factor_max": {
+  "printed": "9.1",
+  "value": 9.09,
+  "source": "1+RO[\"tails_free\"][\"nuisances_forced_1\"][\"radiated_part\"][1]",
+  "ok": true
+ },
+ "height_10_forced1": {
+  "printed": "191",
+  "value": 191.0,
+  "source": "RO[\"height_10pct\"][\"delta_forced_1\"]",
+  "ok": true
+ },
+ "height_free_forced1": {
+  "printed": "48",
+  "value": 48.0,
+  "source": "RO[\"height_free\"][\"delta_forced_1\"]",
+  "ok": true
+ },
+ "height_free_forced05": {
+  "printed": "4",
+  "value": 4.0,
+  "source": "RO[\"height_free\"][\"delta_forced_05\"]",
+  "ok": true
+ },
+ "height_free_low_pct": {
+  "printed": "-61",
+  "value": -61.0,
+  "source": "100*RO[\"height_free\"][\"nuisances_forced_1\"][\"height\"][0]",
+  "ok": true
+ },
+ "height_free_high_pct": {
+  "printed": "37",
+  "value": 37.0,
+  "source": "100*RO[\"height_free\"][\"nuisances_forced_1\"][\"height\"][1]",
+  "ok": true
+ },
+ "all_free_falling": {
+  "printed": "9",
+  "value": 9.0,
+  "source": "RO[\"everything_free\"][\"delta_falling\"]",
+  "ok": true
+ },
+ "all_free_forced1": {
+  "printed": "7",
+  "value": 7.0,
+  "source": "RO[\"everything_free\"][\"delta_forced_1\"]",
+  "ok": true
+ },
+ "O3_met_in": {
+  "printed": "19",
+  "value": 19.0,
+  "source": "sum(v[\"n_low_x\"][0] >= 0.5 and v[\"low_minus_all_sigma_x\"] > 2 for v in LOWX)",
+  "ok": true
+ },
+ "low_variants": {
+  "printed": "49",
+  "value": 49.0,
+  "source": "len(LOWX)",
+  "ok": true
+ },
+ "low_x_min": {
+  "printed": "0.18",
+  "value": 0.179,
+  "source": "min(v[\"n_low_x\"][0] for v in PHYS if \"n_low_x\" in v)",
+  "ok": true
+ },
+ "low_x_max": {
+  "printed": "0.57",
+  "value": 0.574,
+  "source": "max(v[\"n_low_x\"][0] for v in PHYS if \"n_low_x\" in v)",
+  "ok": true
+ },
+ "low_xp_max": {
+  "printed": "0.27",
+  "value": 0.268,
+  "source": "max(v[\"n_low_xp\"][0] for v in PHYS if \"n_low_xp\" in v)",
+  "ok": true
+ },
+ "low_xp_sigma_max": {
+  "printed": "2.4",
+  "value": 2.4,
+  "source": "max(v[\"low_minus_all_sigma_xp\"] for v in RO.values() if \"n_low_xp\" in v)",
+  "ok": true
+ },
+ "low_xp_above_2": {
+  "printed": "7",
+  "value": 7.0,
+  "source": "sum(v[\"low_minus_all_sigma_xp\"] > 2 for v in RO.values() if \"n_low_xp\" in v)",
+  "ok": true
+ },
+ "excess_sigma_max": {
+  "printed": "1.2",
+  "value": 1.1794871794871795,
+  "source": "max(SIG(v) for v in LOWX)",
+  "ok": true
+ },
+ "excess_sigma_min": {
+  "printed": "-3.4",
+  "value": -3.4285714285714284,
+  "source": "min(SIG(v) for v in LOWX)",
+  "ok": true
+ },
+ "s125_n": {
+  "printed": "0.026",
+  "value": 0.026,
+  "source": "VAR(\"s=1.25 M^2\")[\"n\"]",
+  "ok": true
+ },
+ "s125_chi2": {
+  "printed": "131",
+  "value": 131.0,
+  "source": "VAR(\"s=1.25 M^2\")[\"chi2\"]",
+  "ok": true
+ },
+ "s125_low": {
+  "printed": "0.028",
+  "value": 0.028,
+  "source": "VAR(\"s=1.25 M^2\")[\"n_low\"]",
+  "ok": true
+ },
+ "xi_n": {
+  "printed": "0.137",
+  "value": 0.137,
+  "source": "VAR(\"xi\")[\"n\"]",
+  "ok": true
+ },
+ "fig1_best_min": {
+  "printed": "0.92",
+  "value": 0.916,
+  "source": "min(NO[\"fig1_1968\"][\"predictions\"][\"best\"])",
+  "ok": true
+ },
+ "fig1_best_max": {
+  "printed": "0.95",
+  "value": 0.947,
+  "source": "max(NO[\"fig1_1968\"][\"predictions\"][\"best\"])",
+  "ok": true
+ },
+ "fig1_falling_min": {
+  "printed": "0.31",
+  "value": 0.308,
+  "source": "min(NO[\"fig1_1968\"][\"predictions\"][\"least bad falling\"])",
+  "ok": true
+ },
+ "fig1_falling_max": {
+  "printed": "0.35",
+  "value": 0.353,
+  "source": "max(NO[\"fig1_1968\"][\"predictions\"][\"least bad falling\"])",
+  "ok": true
+ },
+ "height_1968_6": {
+  "printed": "0.955",
+  "value": 0.955,
+  "source": "HT[\"1968 corrected, 6 deg\"][\"mean\"]",
+  "ok": true
+ },
+ "height_1968_10": {
+  "printed": "0.95",
+  "value": 0.95,
+  "source": "HT[\"1968 corrected, 10 deg\"][\"mean\"]",
+  "ok": true
+ },
+ "height_1971_13": {
+  "printed": "0.914",
+  "value": 0.914,
+  "source": "HT[\"1971 uncorrected, 4 deg, 13 GeV\"][\"mean\"]",
+  "ok": true
+ },
+ "height_1971_20": {
+  "printed": "0.933",
+  "value": 0.933,
+  "source": "HT[\"1971 uncorrected, 4 deg, 20 GeV\"][\"mean\"]",
+  "ok": true
+ },
+ "height_nmc": {
+  "printed": "0.944",
+  "value": 0.944,
+  "source": "HT[\"NMC, near an electron point\"][\"mean\"]",
+  "ok": true
+ },
+ "slope_1968_x": {
+  "printed": "0.041",
+  "value": 0.041,
+  "source": "NO[\"slope_1968\"][\"x\"][\"n\"]",
+  "ok": true
+ },
+ "slope_1968_x_err": {
+  "printed": "0.032",
+  "value": 0.032,
+  "source": "NO[\"slope_1968\"][\"x\"][\"err\"]",
+  "ok": true
+ },
+ "slope_1974_same_x": {
+  "printed": "0.117",
+  "value": 0.117,
+  "source": "NO[\"slope_1968\"][\"x\"][\"n_1974_same_range\"]",
+  "ok": true
+ },
+ "slope_1968_xp": {
+  "printed": "-0.034",
+  "value": -0.034,
+  "source": "NO[\"slope_1968\"][\"xp\"][\"n\"]",
+  "ok": true
+ },
+ "corner_points": {
+  "printed": "15",
+  "value": 15.0,
+  "source": "SI[\"against_published\"][\"corner_points\"]",
+  "ok": true
+ },
+ "corner_rms_pct": {
+  "printed": "19",
+  "value": 19.2,
+  "source": "100*SI[\"against_published\"][\"corner_rms\"]",
+  "ok": true
+ },
+ "rest_points": {
+  "printed": "131",
+  "value": 131.0,
+  "source": "SI[\"against_published\"][\"rest_points\"]",
+  "ok": true
+ },
+ "rest_rms_pct": {
+  "printed": "0.9",
+  "value": 0.9199999999999999,
+  "source": "100*SI[\"against_published\"][\"rest_rms\"]",
+  "ok": true
+ },
+ "corner_worst_pct": {
+  "printed": "50",
+  "value": 50.1,
+  "source": "100*CO[\"base\"][\"corner\"][2]",
+  "ok": true
+ },
+ "corner_tail15_rms_pct": {
+  "printed": "8",
+  "value": 8.0,
+  "source": "100*CO[\"elastic_tail_p15\"][\"corner\"][1]",
+  "ok": true
+ },
+ "corner_both15_rms_pct": {
+  "printed": "3",
+  "value": 3.4000000000000004,
+  "source": "100*CO[\"both_p15\"][\"corner\"][1]",
+  "ok": true
+ },
+ "rad4_true_min": {
+  "printed": "3.45",
+  "value": 3.447,
+  "source": "min(r[\"slope_true\"] for r in DA if r[\"p\"] == 4)",
+  "ok": true
+ },
+ "rad4_true_max": {
+  "printed": "3.65",
+  "value": 3.65,
+  "source": "max(r[\"slope_true\"] for r in DA if r[\"p\"] == 4)",
+  "ok": true
+ },
+ "rad4_min": {
+  "printed": "1.19",
+  "value": 1.188,
+  "source": "min(RAD([r for r in DA if r[\"p\"] == 4]))",
+  "ok": true
+ },
+ "rad4_max": {
+  "printed": "2.53",
+  "value": 2.533,
+  "source": "max(RAD([r for r in DA if r[\"p\"] == 4]))",
+  "ok": true
+ },
+ "rad1_min": {
+  "printed": "0.78",
+  "value": 0.784,
+  "source": "min(RAD([r for r in DA if r[\"slope_true\"] >= 1]))",
+  "ok": true
+ },
+ "rad4_share_pct": {
+  "printed": "84",
+  "value": 84.0,
+  "source": "100*next(r[\"radiated_share\"] for r in DA if r[\"p\"] == 4 and r[\"z\"] == \"xp\")",
+  "ok": true
+ },
+ "ex_Q2_lo": {
+  "printed": "3.4",
+  "value": 3.41,
+  "source": "FV[\"example_bin\"][\"Q2\"][0]",
+  "ok": true
+ },
+ "ex_Q2_hi": {
+  "printed": "15.0",
+  "value": 14.96,
+  "source": "FV[\"example_bin\"][\"Q2\"][1]",
+  "ok": true
+ },
+ "ex_fall": {
+  "printed": "1.36",
+  "value": 1.36,
+  "source": "FV[\"example_bin\"][\"fall_of_F2\"]",
+  "ok": true
+ },
+ "ex_elastic": {
+  "printed": "216",
+  "value": 216.0,
+  "source": "FV[\"example_bin\"][\"fall_of_elastic\"]",
+  "ok": true
+ },
+ "fig_best_6_lo": {
+  "printed": "0.90",
+  "value": 0.905,
+  "source": "FV[\"spectra\"][\"nearly scaling (best)\"][\"6 deg\"][0]",
+  "ok": true
+ },
+ "fig_best_6_hi": {
+  "printed": "1.06",
+  "value": 1.058,
+  "source": "FV[\"spectra\"][\"nearly scaling (best)\"][\"6 deg\"][2]",
+  "ok": true
+ },
+ "fig_best_20_lo": {
+  "printed": "0.92",
+  "value": 0.917,
+  "source": "FV[\"spectra\"][\"nearly scaling (best)\"][\"20.6 deg\"][0]",
+  "ok": true
+ },
+ "fig_best_20_hi": {
+  "printed": "1.25",
+  "value": 1.251,
+  "source": "FV[\"spectra\"][\"nearly scaling (best)\"][\"20.6 deg\"][2]",
+  "ok": true
+ },
+ "fig_one_20_hi": {
+  "printed": "2.4",
+  "value": 2.359,
+  "source": "FV[\"spectra\"][\"falls with slope 1\"][\"20.6 deg\"][2]",
+  "ok": true
+ },
+ "fig_el_20_hi": {
+  "printed": "456",
+  "value": 456.341,
+  "source": "FV[\"spectra\"][\"falls like elastic scattering\"][\"20.6 deg\"][2]",
+  "ok": true
+ },
+ "fig_el_6_lo": {
+  "printed": "0.13",
+  "value": 0.13,
+  "source": "FV[\"spectra\"][\"falls like elastic scattering\"][\"6 deg\"][0]",
+  "ok": true
+ },
+ "muon_c_pct": {
+  "printed": "3.3",
+  "value": 3.3000000000000003,
+  "source": "100*DI[\"muon_c_max\"]",
+  "ok": true
+ },
+ "muon_scan_low": {
+  "printed": "-0.04",
+  "value": -0.036,
+  "source": "min(q[\"n\"] for q in DI[\"muon_scan\"])",
+  "ok": true
+ },
+ "gate2_points": {
+  "printed": "140",
+  "value": 140.0,
+  "source": "G2[\"summary\"][\"W>=2, final/raw>0.5 (gate)\"][\"n\"]",
+  "ok": true
+ },
+ "digits_agree_pct": {
+  "printed": "99.8",
+  "value": 99.80799999999999,
+  "source": "100*SE[\"agreement\"]",
+  "ok": true
+ },
+ "digits_differ": {
+  "printed": "48",
+  "value": 48.0,
+  "source": "len(SE[\"disagreements\"])",
+  "ok": true
+ },
+ "gate1_points": {
+  "printed": "17",
+  "value": 17.0,
+  "source": "G1[\"passed\"][\"squared\"]",
+  "ok": true
+ },
+ "gate3_tail_pct": {
+  "printed": "13.9",
+  "value": 13.900000000000002,
+  "source": "100*G3[1][\"miller\"][\"tail_share\"]",
+  "ok": true
+ },
+ "stein_rms_pct": {
+  "printed": "2.4",
+  "value": 2.447567820366603,
+  "source": "100*np.sqrt(np.mean([(q[\"miller_over_measured\"]-1)**2 for q in ST]))",
+  "ok": true
+ },
+ "peak_scaling": {
+  "printed": "0.97",
+  "value": 0.9698115384615383,
+  "source": "np.mean(PEAK(0))",
+  "ok": true
+ },
+ "peak_elastic": {
+  "printed": "0.72",
+  "value": 0.7172769230769229,
+  "source": "np.mean(PEAK(4))",
+  "ok": true
+ },
+ "peak_elastic_worst": {
+  "printed": "0.14",
+  "value": 0.1362,
+  "source": "min(PEAK(4))",
+  "ok": true
+ },
+ "one_pass_worst_pct": {
+  "printed": "173",
+  "value": 172.53099999999998,
+  "source": "100*max(v[\"max_diff\"] for v in LIT)",
+  "ok": true
+ },
+ "low_same": {
+  "printed": "0.03",
+  "value": 0.034,
+  "source": "scan(\"x\",0.2)[\"err\"]",
+  "ok": true
+ },
+ "low_err_xp_all": {
+  "printed": "0.016",
+  "value": 0.016005500930734107,
+  "source": "LO[\"all_xp\"][\"err\"]",
+  "ok": true
+ },
+ "n_T03_x": {
+  "printed": "0.263",
+  "value": 0.263,
+  "source": "scan(\"x\",0.3)[\"n\"]",
+  "ok": true
+ },
+ "n_T05_x": {
+  "printed": "0.237",
+  "value": 0.237,
+  "source": "scan(\"x\",0.5)[\"n\"]",
+  "ok": true
+ },
+ "slope_1968_xp_err": {
+  "printed": "0.033",
+  "value": 0.033,
+  "source": "NO[\"slope_1968\"][\"xp\"][\"err\"]",
+  "ok": true
+ },
+ "fall_min_height": {
+  "printed": "48",
+  "value": 48.0,
+  "source": "RO[\"height_free\"][\"delta_forced_1\"]",
+  "ok": true
+ },
+ "pub_n": {
+  "printed": "0.248",
+  "value": 0.2476,
+  "source": "UN[\"n_published_corrected\"]",
+  "ok": true
+ },
+ "our_n": {
+  "printed": "0.255",
+  "value": 0.2546,
+  "source": "IT[\"p=0\"][\"n\"]",
+  "ok": true
+ },
+ "corner_mean_pct": {
+  "printed": "15",
+  "value": 15.2,
+  "source": "100*CO[\"base\"][\"corner\"][0]",
+  "ok": true
+ },
+ "O3_short_abs": {
+  "printed": "2.0",
+  "value": 1.975609756097561,
+  "source": "-min(SIG(v) for v in LOWX if v[\"n_low_x\"][0] >= 0.5 and v[\"low_minus_all_sigma_x\"] > 2)",
+  "ok": true
+ },
+ "fam_count": {
+  "printed": "14",
+  "value": 14.0,
+  "source": "len(FA)",
+  "ok": true
+ },
+ "fam_others": {
+  "printed": "13",
+  "value": 13.0,
+  "source": "len(FA)-1",
+  "ok": true
+ },
+ "fam_xp": {
+  "printed": "11",
+  "value": 11.0,
+  "source": "len(FXP)",
+  "ok": true
+ },
+ "fam_x": {
+  "printed": "3",
+  "value": 3.0,
+  "source": "len(FX)",
+  "ok": true
+ },
+ "fam_lo_min": {
+  "printed": "0.13",
+  "value": 0.133,
+  "source": "min(r[\"own_range\"][0] for r in FXP)",
+  "ok": true
+ },
+ "fam_lo_max": {
+  "printed": "0.14",
+  "value": 0.142,
+  "source": "max(r[\"own_range\"][0] for r in FXP)",
+  "ok": true
+ },
+ "fam_hi_min": {
+  "printed": "0.28",
+  "value": 0.277,
+  "source": "min(r[\"own_range\"][1] for r in FXP)",
+  "ok": true
+ },
+ "fam_hi_max": {
+  "printed": "0.32",
+  "value": 0.319,
+  "source": "max(r[\"own_range\"][1] for r in FXP)",
+  "ok": true
+ },
+ "fam_x_lo": {
+  "printed": "0.07",
+  "value": 0.074,
+  "source": "min(r[\"own_range\"][0] for r in FX)",
+  "ok": true
+ },
+ "fam_x_hi": {
+  "printed": "0.27",
+  "value": 0.266,
+  "source": "max(r[\"own_range\"][1] for r in FX)",
+  "ok": true
+ },
+ "fam_x_chi_min": {
+  "printed": "146",
+  "value": 146.44,
+  "source": "min(r[\"chi2\"] for r in FX)",
+  "ok": true
+ },
+ "fam_x_chi_max": {
+  "printed": "155",
+  "value": 155.17,
+  "source": "max(r[\"chi2\"] for r in FX)",
+  "ok": true
+ },
+ "fam_half_min": {
+  "printed": "90",
+  "value": 90.4,
+  "source": "min(r[\"delta\"][\"0.5\"] for r in FA.values())",
+  "ok": true
+ },
+ "fam_one_min": {
+  "printed": "799",
+  "value": 799.4,
+  "source": "min(r[\"delta\"][\"1.0\"] for r in FA.values())",
+  "ok": true
+ },
+ "flat_p0_x": {
+  "printed": "200",
+  "value": 200.09514747859183,
+  "source": "(FA[\"shape_in_x_flat\"][\"p0_chi2\"]-A[0][\"chi2\"])/FW[\"main\"][\"s2\"]",
+  "ok": true
+ },
+ "flat_p0_xp": {
+  "printed": "12",
+  "value": 12.35965746907708,
+  "source": "(FA[\"damping_flat\"][\"p0_chi2\"]-A[0][\"chi2\"])/FW[\"main\"][\"s2\"]",
+  "ok": true
+ },
+ "sim_best_n": {
+  "printed": "0.23",
+  "value": 0.229,
+  "source": "SB[\"true_n\"]",
+  "ok": true
+ },
+ "sim_one_n": {
+  "printed": "0.98",
+  "value": 0.982,
+  "source": "S1[\"true_n\"]",
+  "ok": true
+ },
+ "sim_95": {
+  "printed": "3.7",
+  "value": 3.66,
+  "source": "max(SB[\"delta_95\"], S1[\"delta_95\"])",
+  "ok": true
+ },
+ "sim_max": {
+  "printed": "8.5",
+  "value": 8.52,
+  "source": "max(SB[\"delta_max\"], S1[\"delta_max\"])",
+  "ok": true
+ },
+ "pair_raw_a": {
+  "printed": "66900",
+  "value": 66900.0,
+  "source": "R1[\"pair\"][\"raw\"][0]",
+  "ok": true
+ },
+ "pair_raw_b": {
+  "printed": "223",
+  "value": 223.0,
+  "source": "R1[\"pair\"][\"raw\"][1]",
+  "ok": true
+ },
+ "pair_Q2_a": {
+  "printed": "3.4",
+  "value": 3.41,
+  "source": "R1[\"pair\"][\"Q2\"][0]",
+  "ok": true
+ },
+ "pair_Q2_b": {
+  "printed": "13.6",
+  "value": 13.6,
+  "source": "R1[\"pair\"][\"Q2\"][1]",
+  "ok": true
+ },
+ "pair_ratio_raw": {
+  "printed": "300",
+  "value": 300.0,
+  "source": "R1[\"pair\"][\"ratio_raw\"]",
+  "ok": true
+ },
+ "pair_F2": {
+  "printed": "1.01",
+  "value": 1.014,
+  "source": "R1[\"pair\"][\"ratio_F2_uncorrected\"]",
+  "ok": true
+ },
+ "pair_err": {
+  "printed": "0.03",
+  "value": 0.034,
+  "source": "R1[\"pair\"][\"error_of_ratio\"]",
+  "ok": true
+ },
+ "pair_ff": {
+  "printed": "150",
+  "value": 150.0,
+  "source": "R1[\"pair\"][\"ratio_form_factors\"]",
+  "ok": true
+ },
+ "D_min": {
+  "printed": "0.93",
+  "value": 0.926,
+  "source": "R1[\"D\"][\"range\"][0]",
+  "ok": true
+ },
+ "D_slope": {
+  "printed": "-0.02",
+  "value": -0.016,
+  "source": "R1[\"D\"][\"mean_slope\"]",
+  "ok": true
+ },
+ "cnt_x": {
+  "printed": "138",
+  "value": 138.0,
+  "source": "R1[\"counts\"][\"bins\"][\"x\"][\"in_bins\"]",
+  "ok": true
+ },
+ "cnt_xp": {
+  "printed": "139",
+  "value": 139.0,
+  "source": "R1[\"counts\"][\"bins\"][\"xp\"][\"in_bins\"]",
+  "ok": true
+ },
+ "cnt_dof_x": {
+  "printed": "128",
+  "value": 128.0,
+  "source": "LO[\"all_x\"][\"dof\"]",
+  "ok": true
+ },
+ "cnt_dof_xp": {
+  "printed": "129",
+  "value": 129.0,
+  "source": "LO[\"all_xp\"][\"dof\"]",
+  "ok": true
+ },
+ "step_diff": {
+  "printed": "0.23",
+  "value": 0.233,
+  "source": "R1[\"step\"][\"diff\"]",
+  "ok": true
+ },
+ "step_err": {
+  "printed": "0.03",
+  "value": 0.03,
+  "source": "R1[\"step\"][\"diff_err\"]",
+  "ok": true
+ },
+ "step_rho": {
+  "printed": "0.47",
+  "value": 0.47,
+  "source": "R1[\"step\"][\"correlation\"]",
+  "ok": true
+ },
+ "step_scale": {
+  "printed": "1.9",
+  "value": 1.94,
+  "source": "R1[\"step\"][\"scale\"]",
+  "ok": true
+ },
+ "step_scaled": {
+  "printed": "4.0",
+  "value": 4.0,
+  "source": "R1[\"step\"][\"sigmas_scaled\"]",
+  "ok": true
+ },
+ "step_exact": {
+  "printed": "0.22",
+  "value": 0.219,
+  "source": "R1[\"step\"][\"exact_step\"]",
+  "ok": true
+ },
+ "step_used": {
+  "printed": "49",
+  "value": 49.0,
+  "source": "R1[\"step\"][\"used\"]",
+  "ok": true
+ },
+ "raw_bin_max_full": {
+  "printed": "0.56",
+  "value": 0.564,
+  "source": "max(WE[\"x\"][\"uncorrected\"][\"full\"][\"per_bin\"])",
+  "ok": true
+ },
+ "muon_sigma_abs": {
+  "printed": "1.3",
+  "value": 1.26,
+  "source": "abs(MU[\"comparison\"][\"x\"][\"sigmas\"])",
+  "ok": true
+ },
+ "mu_points": {
+  "printed": "32",
+  "value": 32.0,
+  "source": "MU[\"comparison\"][\"x\"][\"muons\"][\"points\"]",
+  "ok": true
+ },
+ "mu_90": {
+  "printed": "20",
+  "value": 20.0,
+  "source": "NM[\"points_by_energy\"][\"90\"]",
+  "ok": true
+ },
+ "mu_120": {
+  "printed": "12",
+  "value": 12.0,
+  "source": "NM[\"points_by_energy\"][\"120\"]",
+  "ok": true
+ },
+ "mu_undone": {
+  "printed": "0.011",
+  "value": 0.011,
+  "source": "NM[\"variants\"][\"shifts undone, large-angle trigger\"][\"n\"]",
+  "ok": true
+ },
+ "mu_undone_err": {
+  "printed": "0.038",
+  "value": 0.038,
+  "source": "NM[\"variants\"][\"shifts undone, large-angle trigger\"][\"err\"]",
+  "ok": true
+ },
+ "mu_undone_sigma": {
+  "printed": "1.1",
+  "value": 1.13,
+  "source": "abs(NM[\"variants\"][\"shifts undone, large-angle trigger\"][\"sigmas\"])",
+  "ok": true
+ },
+ "mu_free": {
+  "printed": "-0.010",
+  "value": -0.01,
+  "source": "NM[\"variants\"][\"shifts undone, height free\"][\"n\"]",
+  "ok": true
+ },
+ "mu_free_err": {
+  "printed": "0.038",
+  "value": 0.038,
+  "source": "NM[\"variants\"][\"shifts undone, height free\"][\"err\"]",
+  "ok": true
+ },
+ "mu_free_sigma": {
+  "printed": "1.5",
+  "value": 1.48,
+  "source": "abs(NM[\"variants\"][\"shifts undone, height free\"][\"sigmas\"])",
+  "ok": true
+ },
+ "mu_R": {
+  "printed": "0.002",
+  "value": 0.002,
+  "source": "NM[\"variants\"][\"R = 0.18\"][\"n\"]",
+  "ok": true
+ }
+}

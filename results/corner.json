@@ -1,0 +1,452 @@
+{
+"base": {
+"corner_points": 15,
+"corner": [
+0.152,
+0.192,
+0.501
+],
+"corner_of_raw": [
+0.064,
+0.066,
+0.093
+],
+"rest_points": 131,
+"rest": [
+0.004,
+0.009,
+0.031
+],
+"rest_of_raw": [
+0.005,
+0.009,
+0.024
+],
+"corner_stat_of_raw": 0.022
+},
+"thickness_p25": {
+"corner_points": 15,
+"corner": [
+0.072,
+0.091,
+0.213
+],
+"corner_of_raw": [
+0.03,
+0.033,
+0.051
+],
+"rest_points": 131,
+"rest": [
+0.013,
+0.027,
+0.052
+],
+"rest_of_raw": [
+0.018,
+0.032,
+0.07
+],
+"corner_stat_of_raw": 0.022
+},
+"thickness_p50": {
+"corner_points": 15,
+"corner": [
+-0.007,
+0.029,
+-0.059
+],
+"corner_of_raw": [
+-0.002,
+0.015,
+-0.029
+],
+"rest_points": 131,
+"rest": [
+0.021,
+0.049,
+-0.089
+],
+"rest_of_raw": [
+0.032,
+0.057,
+0.12
+],
+"corner_stat_of_raw": 0.022
+},
+"elastic_tail_p10": {
+"corner_points": 15,
+"corner": [
+0.097,
+0.116,
+0.259
+],
+"corner_of_raw": [
+0.042,
+0.044,
+0.062
+],
+"rest_points": 131,
+"rest": [
+0.002,
+0.009,
+-0.027
+],
+"rest_of_raw": [
+0.003,
+0.009,
+0.023
+],
+"corner_stat_of_raw": 0.022
+},
+"elastic_tail_p15": {
+"corner_points": 15,
+"corner": [
+0.069,
+0.08,
+0.14
+],
+"corner_of_raw": [
+0.031,
+0.033,
+0.047
+],
+"rest_points": 131,
+"rest": [
+0.001,
+0.009,
+-0.031
+],
+"rest_of_raw": [
+0.003,
+0.009,
+-0.024
+],
+"corner_stat_of_raw": 0.022
+},
+"radiated_part_p10": {
+"corner_points": 15,
+"corner": [
+0.102,
+0.148,
+0.427
+],
+"corner_of_raw": [
+0.039,
+0.045,
+0.077
+],
+"rest_points": 131,
+"rest": [
+-0.02,
+0.026,
+-0.068
+],
+"rest_of_raw": [
+-0.019,
+0.023,
+-0.057
+],
+"corner_stat_of_raw": 0.022
+},
+"radiated_part_p20": {
+"corner_points": 15,
+"corner": [
+0.055,
+0.114,
+0.36
+],
+"corner_of_raw": [
+0.015,
+0.031,
+0.065
+],
+"rest_points": 131,
+"rest": [
+-0.043,
+0.051,
+-0.113
+],
+"rest_of_raw": [
+-0.042,
+0.047,
+-0.093
+],
+"corner_stat_of_raw": 0.022
+},
+"both_p5": {
+"corner_points": 15,
+"corner": [
+0.099,
+0.131,
+0.345
+],
+"corner_of_raw": [
+0.04,
+0.044,
+0.067
+],
+"rest_points": 131,
+"rest": [
+-0.009,
+0.015,
+-0.048
+],
+"rest_of_raw": [
+-0.008,
+0.013,
+-0.04
+],
+"corner_stat_of_raw": 0.022
+},
+"both_p10": {
+"corner_points": 15,
+"corner": [
+0.048,
+0.075,
+0.196
+],
+"corner_of_raw": [
+0.018,
+0.024,
+0.043
+],
+"rest_points": 131,
+"rest": [
+-0.022,
+0.029,
+-0.076
+],
+"rest_of_raw": [
+-0.021,
+0.025,
+-0.06
+],
+"corner_stat_of_raw": 0.022
+},
+"both_p15": {
+"corner_points": 15,
+"corner": [
+-0.001,
+0.034,
+-0.058
+],
+"corner_of_raw": [
+-0.004,
+0.016,
+-0.035
+],
+"rest_points": 131,
+"rest": [
+-0.035,
+0.043,
+-0.104
+],
+"rest_of_raw": [
+-0.033,
+0.038,
+-0.08
+],
+"corner_stat_of_raw": 0.022
+},
+"stein_form": {
+"corner_points": 15,
+"corner": [
+0.07,
+0.104,
+0.297
+],
+"corner_of_raw": [
+0.029,
+0.038,
+0.054
+],
+"rest_points": 131,
+"rest": [
+0.003,
+0.027,
+-0.115
+],
+"rest_of_raw": [
+0.008,
+0.025,
+-0.067
+],
+"corner_stat_of_raw": 0.022
+},
+"peaking_only": {
+"corner_points": 15,
+"corner": [
+0.171,
+0.211,
+0.536
+],
+"corner_of_raw": [
+0.072,
+0.074,
+0.103
+],
+"rest_points": 131,
+"rest": [
+0.01,
+0.013,
+0.049
+],
+"rest_of_raw": [
+0.01,
+0.012,
+0.031
+],
+"corner_stat_of_raw": 0.022
+},
+"low_Q2_x12": {
+"corner_points": 15,
+"corner": [
+0.038,
+0.133,
+0.295
+],
+"corner_of_raw": [
+0.0,
+0.059,
+-0.096
+],
+"rest_points": 131,
+"rest": [
+0.006,
+0.011,
+0.039
+],
+"rest_of_raw": [
+0.006,
+0.011,
+0.027
+],
+"corner_stat_of_raw": 0.022
+},
+"low_Q2_x13": {
+"corner_points": 15,
+"corner": [
+-0.007,
+0.142,
+0.214
+],
+"corner_of_raw": [
+-0.024,
+0.082,
+-0.153
+],
+"rest_points": 131,
+"rest": [
+0.006,
+0.012,
+0.048
+],
+"rest_of_raw": [
+0.007,
+0.012,
+0.029
+],
+"corner_stat_of_raw": 0.022
+},
+"low_Q2_x15": {
+"corner_points": 15,
+"corner": [
+-0.083,
+0.19,
+-0.3
+],
+"corner_of_raw": [
+-0.066,
+0.126,
+-0.243
+],
+"rest_points": 131,
+"rest": [
+0.007,
+0.014,
+0.065
+],
+"rest_of_raw": [
+0.008,
+0.013,
+0.038
+],
+"corner_stat_of_raw": 0.022
+},
+"low_Q2_x2": {
+"corner_points": 15,
+"corner": [
+-0.218,
+0.308,
+-0.479
+],
+"corner_of_raw": [
+-0.137,
+0.205,
+-0.388
+],
+"rest_points": 131,
+"rest": [
+0.008,
+0.02,
+0.102
+],
+"rest_of_raw": [
+0.008,
+0.018,
+0.059
+],
+"corner_stat_of_raw": 0.022
+},
+"dipole": {
+"corner_points": 15,
+"corner": [
+0.131,
+0.164,
+0.417
+],
+"corner_of_raw": [
+0.055,
+0.057,
+0.082
+],
+"rest_points": 131,
+"rest": [
+0.004,
+0.009,
+0.028
+],
+"rest_of_raw": [
+0.005,
+0.009,
+0.022
+],
+"corner_stat_of_raw": 0.022
+},
+"no_proton_radiation": {
+"corner_points": 15,
+"corner": [
+0.155,
+0.195,
+0.507
+],
+"corner_of_raw": [
+0.065,
+0.067,
+0.095
+],
+"rest_points": 131,
+"rest": [
+0.005,
+0.01,
+0.033
+],
+"rest_of_raw": [
+0.006,
+0.01,
+0.025
+],
+"corner_stat_of_raw": 0.022
+}
+}

@@ -1,0 +1,76 @@
+{
+ "all_x": [
+  0.077,
+  0.021,
+  138
+ ],
+ "all_xprime": [
+  -0.022,
+  0.018,
+  139
+ ],
+ "uncorrected_x": [
+  -0.052,
+  0.025,
+  138
+ ],
+ "uncorrected_xprime": [
+  -0.179,
+  0.021,
+  139
+ ],
+ "tail_only_x": [
+  -0.048,
+  0.024,
+  138
+ ],
+ "low_T_x": [
+  0.474,
+  0.087,
+  49
+ ],
+ "low_T_xprime": [
+  0.087,
+  0.114,
+  46
+ ],
+ "published_x": [
+  0.072,
+  0.021,
+  138
+ ],
+ "counts": {
+  "points": 156,
+  "main": 141,
+  "T_le_02": 58,
+  "T_gt_05": 25,
+  "T_max": 0.804,
+  "T_median": 0.256,
+  "factor_near_1": 19,
+  "factor_near_1_T_above_02": 18,
+  "published_near_1": 21,
+  "published_near_1_T_above_02": 20,
+  "published_factor": [
+   0.18,
+   1.36
+  ],
+  "published_points": 146,
+  "published_below_08": 29,
+  "our_factor": [
+   0.27,
+   1.37
+  ],
+  "elastic_share_max": 0.61,
+  "T_gt_05_at_6deg": 13,
+  "x_min_T_le_02": 0.393,
+  "T_gt_05_in_main": 15
+ },
+ "against_published": {
+  "corner_points": 15,
+  "corner_in_main": 1,
+  "corner_rms": 0.192,
+  "rest_points": 131,
+  "rest_rms": 0.0092,
+  "rest_worst": 0.031
+ }
+}

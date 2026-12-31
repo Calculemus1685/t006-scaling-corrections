@@ -1,0 +1,331 @@
+{
+ "pub380": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/0250/slac-pub-0380.pdf",
+  "what": "Mo and Tsai, radiative corrections to elastic and inelastic ep and mu-p scattering (SLAC-PUB-380)",
+  "http": "200",
+  "date": "2026-12-30T01:26:44",
+  "bytes": 2791721,
+  "file": "literature/pdf/pub380/paper.pdf",
+  "sha256": "0a787ea3bf8681e34c7a71216ca83dc5613261476042312affbe9ceabe2b345f"
+ },
+ "pub642": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/0500/slac-pub-0642.pdf",
+  "what": "Bloom et al. 1969, inelastic e-p at 6 and 10 degrees (SLAC-PUB-642)",
+  "http": "200",
+  "date": "2026-12-30T01:26:49",
+  "bytes": 491258,
+  "file": "literature/pdf/pub642/paper.pdf",
+  "sha256": "d1c1058d18baeffafcda9908ba395a8fd0cc0e5b72da6bc288eb142a738af6e7"
+ },
+ "pub650": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/0500/slac-pub-0650.pdf",
+  "what": "Breidenbach et al. 1969, observed behavior of inelastic e-p (SLAC-PUB-650)",
+  "http": "200",
+  "date": "2026-12-30T01:26:54",
+  "bytes": 817956,
+  "file": "literature/pdf/pub650/paper.pdf",
+  "sha256": "8d6ad9430879ffd875ba027aa70cded132f97f197c3f8ea4dbf3c46f6b7247da"
+ },
+ "pub660": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/0500/slac-pub-0660.pdf",
+  "what": "review (SLAC-PUB-660)",
+  "http": "200",
+  "date": "2026-12-30T01:27:04",
+  "bytes": 2636298,
+  "file": "literature/pdf/pub660/paper.pdf",
+  "sha256": "c0b70d6b362f64338682c0b4f6674a781152d93d301e8011807cdef47a591a27"
+ },
+ "pub677": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/0500/slac-pub-0677.pdf",
+  "what": "review (SLAC-PUB-677)",
+  "http": "200",
+  "date": "2026-12-30T01:27:10",
+  "bytes": 1401848,
+  "file": "literature/pdf/pub677/paper.pdf",
+  "sha256": "50893201671cd75db536e1b7406a01195da4480a5c071c47ac55dbbb208c131e"
+ },
+ "pub796": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/0750/slac-pub-0796.pdf",
+  "what": "SLAC-MIT 1970, Kiev conference report (SLAC-PUB-796)",
+  "http": "200",
+  "date": "2026-12-30T01:27:17",
+  "bytes": 2830588,
+  "file": "literature/pdf/pub796/paper.pdf",
+  "sha256": "1622a0d7728c5639f642cdb287e2b95ba6e524ddad408a4d7b153adb36b973f4"
+ },
+ "pub815": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/0750/slac-pub-0815.pdf",
+  "what": "SLAC-PUB-815, number to be checked",
+  "http": "200",
+  "date": "2026-12-30T01:27:25",
+  "bytes": 1271637,
+  "file": "literature/pdf/pub815/paper.pdf",
+  "sha256": "cb0372650b6d09c1af83e483777b4d016230b7234128839f6fa6cac959af6d54"
+ },
+ "pub848": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/0750/slac-pub-0848.pdf",
+  "what": "Tsai, radiative corrections to electron scattering (SLAC-PUB-848)",
+  "http": "200",
+  "date": "2026-12-30T01:27:36",
+  "bytes": 4112884,
+  "file": "literature/pdf/pub848/paper.pdf",
+  "sha256": "c3c7493cb3ff9ce681b0aab4e4345d24c6573817b5da1a6bfca2b8f53cbeacbc"
+ },
+ "pub5442": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/5250/slac-pub-5442.pdf",
+  "what": "Whitlow et al. 1991, F2 from a global reanalysis (SLAC-PUB-5442)",
+  "http": "200",
+  "date": "2026-12-30T01:27:41",
+  "bytes": 1231651,
+  "file": "literature/pdf/pub5442/paper.pdf",
+  "sha256": "2cc1769d7305775053988ab7fc5082ad262f957482af247d750370a5952f17d2"
+ },
+ "pub5284": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/5250/slac-pub-5284.pdf",
+  "what": "Whitlow et al. 1990, R from a global reanalysis (SLAC-PUB-5284)",
+  "http": "200",
+  "date": "2026-12-30T01:27:47",
+  "bytes": 594276,
+  "file": "literature/pdf/pub5284/paper.pdf",
+  "sha256": "f670e8cc19f89cf7d6e48c2a8340639d276bdfd7f9f9f8d9d81ea1d7cc541a3a"
+ },
+ "r357": {
+  "url": "https://inspirehep.net/files/546b978b7c6224876d39b3867cb1bb2c",
+  "what": "Whitlow thesis 1990 with tables (SLAC-357)",
+  "http": "200",
+  "date": "2026-12-30T01:28:33",
+  "bytes": 9212605,
+  "file": "literature/pdf/r357/paper.pdf",
+  "sha256": "991798327cab420ec406e1a9be15d8f2a77eaad1183732e8f0d3f5b6186323ea"
+ },
+ "krasny": {
+  "url": "https://arxiv.org/pdf/0805.0690",
+  "what": "Krasny, radiative corrections to DIS (arXiv:0805.0690)",
+  "http": "200",
+  "date": "2026-12-30T01:27:54",
+  "bytes": 96426,
+  "file": "literature/pdf/krasny/paper.pdf",
+  "sha256": "eb200d1faf19c371654a3729aa02980efb61ce9e16f0bcda6c394a2be693dff7"
+ },
+ "r129": {
+  "url": "https://inspirehep.net/files/859f4dd7d169b28cc1c1dc67bb0482dd",
+  "what": "Miller thesis 1971, inelastic electron scattering at large angles (SLAC-129)",
+  "http": "200",
+  "date": "2026-12-30T01:28:37",
+  "bytes": 9552690,
+  "file": "literature/pdf/r129/paper.pdf",
+  "sha256": "5968323d10352497ddd3dc6ad5b1d681a6a6a7e470b714c09f97793ac9b8b4dd"
+ },
+ "r185": {
+  "url": "https://inspirehep.net/files/e876144e86ed9c66b0c015b9cec0358a",
+  "what": "Atwood thesis 1975, 50 and 60 degrees (SLAC-185)",
+  "http": "200",
+  "date": "2026-12-30T01:28:41",
+  "bytes": 6577420,
+  "file": "literature/pdf/r185/paper.pdf",
+  "sha256": "532d3c355d0a3840ec53b307eb3da9bd073234a3bbe31da2d06b71ea149710b2"
+ },
+ "pub1528": {
+  "url": "https://inspirehep.net/files/3b475998b3e06e92047bc4d758c8f0be",
+  "what": "Stein et al. 1975, 4 degrees (SLAC-PUB-1528)",
+  "http": "200",
+  "date": "2026-12-30T01:28:45",
+  "bytes": 5628589,
+  "file": "literature/pdf/pub1528/paper.pdf",
+  "sha256": "e2c5c44b9f78722b76f8c14ed14bd14c4c6bb28d904eb674822e8379bfa05fd0"
+ },
+ "pub2248": {
+  "url": "https://inspirehep.net/files/b134444af0e6e0642fc5b448550e02dd",
+  "what": "Bodek et al. 1979, neutron and proton structure functions (SLAC-PUB-2248)",
+  "http": "200",
+  "date": "2026-12-30T01:28:48",
+  "bytes": 480702,
+  "file": "literature/pdf/pub2248/paper.pdf",
+  "sha256": "2fa2c80ece0ed7e76438e09c383cd9d05271d6173c745dba5b2e7e001a4c8fbb"
+ },
+ "pub1442": {
+  "url": "https://inspirehep.net/files/623963606ca76fe098711cbe7d573bb1",
+  "what": "Bodek et al. 1974, deviations from scaling (SLAC-PUB-1442)",
+  "http": "200",
+  "date": "2026-12-30T01:28:52",
+  "bytes": 658442,
+  "file": "literature/pdf/pub1442/paper.pdf",
+  "sha256": "859ea25678f2d02899b91f8a6f87e6527501f6db002319b47b03749b0c45a7e5"
+ },
+ "pub907": {
+  "url": "https://inspirehep.net/files/3cf799f9044e8fc2575cbb8ffe3845d5",
+  "what": "Friedman et al. 1971, behavior of the structure functions (SLAC-PUB-907)",
+  "http": "200",
+  "date": "2026-12-30T01:28:55",
+  "bytes": 1106577,
+  "file": "literature/pdf/pub907/paper.pdf",
+  "sha256": "08b048d9104d988c90b7a03d8f3db9fe3d0ecec707f6157418adb337c8a8e914"
+ },
+ "r214": {
+  "url": "https://www.osti.gov/servlets/purl/6852995",
+  "what": "Mestayer thesis 1978 (SLAC-214)",
+  "http": "200",
+  "date": "2026-12-30T01:29:11",
+  "bytes": 6114375,
+  "file": "literature/pdf/r214/paper.pdf",
+  "sha256": "c8b304db9dac350b74e33757f81a07b1ff586ef31810bf5fe21ca039eecc8926"
+ },
+ "bodek73": {
+  "url": "https://dspace.mit.edu/server/api/core/bitstreams/fddcd0ff-fdf5-40b7-bfd7-a99a3baae746/content",
+  "what": "Bodek thesis 1973, inelastic e-d scattering (hdl 1721.1/13341)",
+  "http": "200",
+  "date": "2026-12-30T01:30:45",
+  "bytes": 11924511,
+  "file": "literature/pdf/bodek73/paper.pdf",
+  "sha256": "4af81f270ecd40461029bc732be3e8765359c7b27221c969851e33cbced31b3c"
+ },
+ "poucher71": {
+  "url": "https://dspace.mit.edu/server/api/core/bitstreams/28076c87-1d6f-4adc-b4db-88b81e5d85df/content",
+  "what": "Poucher thesis 1971, inelastic e-d scattering (hdl 1721.1/13333)",
+  "http": "200",
+  "date": "2026-12-30T01:29:43",
+  "bytes": 7435606,
+  "file": "literature/pdf/poucher71/paper.pdf",
+  "sha256": "74f37000a5364381d6eee142b3e90363a179d42e12a6c4f8d10b1dfd96da2204"
+ },
+ "riordan73": {
+  "url": "https://dspace.mit.edu/server/api/core/bitstreams/28508cc2-b14e-4b3d-a89f-aa82c1f7507f/content",
+  "what": "Riordan thesis 1973, nucleon structure functions (hdl 1721.1/13346)",
+  "http": "200",
+  "date": "2026-12-30T01:29:43",
+  "bytes": 10728475,
+  "file": "literature/pdf/riordan73/paper.pdf",
+  "sha256": "5bf4723f9a8f15181dfc96dc7aa8579fc4b9a8fb4b01840728c38bf501dbf1c7"
+ },
+ "hd_stein": {
+  "url": "https://www.hepdata.net/download/submission/ins100597/1/yaml",
+  "what": "HEPData, Stein 1975 (ins100597)",
+  "http": "403",
+  "date": "2026-12-30T01:30:51",
+  "bytes": 5286,
+  "error": "HTTP 403"
+ },
+ "hd_whitlow": {
+  "url": "https://www.hepdata.net/download/submission/ins295113/1/yaml",
+  "what": "HEPData, Whitlow 1990 re-analysis, all tables (ins295113)",
+  "http": "403",
+  "date": "2026-12-30T01:30:51",
+  "bytes": 5281,
+  "error": "HTTP 403"
+ },
+ "hd_bodek": {
+  "url": "https://www.hepdata.net/download/submission/ins140185/1/yaml",
+  "what": "HEPData, Bodek 1979 (ins140185)",
+  "http": "403",
+  "date": "2026-12-30T01:30:51",
+  "bytes": 5286,
+  "error": "HTTP 403"
+ },
+ "hd_miller": {
+  "url": "https://www.hepdata.net/download/submission/ins67114/1/yaml",
+  "what": "HEPData, Miller 1971 (ins67114)",
+  "http": "403",
+  "date": "2026-12-30T01:30:51",
+  "bytes": 5283,
+  "error": "HTTP 403"
+ },
+ "badelek94": {
+  "url": "https://arxiv.org/pdf/hep-ph/9403238",
+  "what": "Badelek et al. 1994, Mo-Tsai against Dubna corrections (arXiv:hep-ph/9403238)",
+  "http": "200",
+  "date": "2026-12-30T01:33:15",
+  "bytes": 199614,
+  "file": "literature/pdf/badelek94/paper.pdf",
+  "sha256": "df2806caf5a83f999559d81b37b4622a53df8449c2b99a8d897c31d7c3812037"
+ },
+ "nmc96src": {
+  "url": "https://arxiv.org/e-print/hep-ph/9610231",
+  "what": "NMC 1996, arXiv source with the F2 tables",
+  "http": "200",
+  "date": "2026-12-30T01:33:15",
+  "bytes": 290892,
+  "file": "literature/pdf/nmc96src/source.bin",
+  "sha256": "d1a629faf81259c71bb082af2810ff5e22c9d83d4c35fec6ccbf3648d1f4b15c"
+ },
+ "nmc96": {
+  "url": "https://arxiv.org/pdf/hep-ph/9610231",
+  "what": "NMC 1996, F2 proton and deuteron from muons (arXiv:hep-ph/9610231)",
+  "http": "200",
+  "date": "2026-12-30T01:33:15",
+  "bytes": 932668,
+  "file": "literature/pdf/nmc96/paper.pdf",
+  "sha256": "ebbccbceb3ea57f82eb3ac9519e393e69935e33573ff2543e7c422d5d9f41b01"
+ },
+ "kendall_nobel": {
+  "url": "https://www.nobelprize.org/uploads/2018/06/kendall-lecture-1.pdf",
+  "what": "Kendall, Nobel lecture 1990",
+  "http": "200",
+  "date": "2026-12-30T01:33:15",
+  "bytes": 953225,
+  "file": "literature/pdf/kendall_nobel/paper.pdf",
+  "sha256": "e99417d7a9d75db0273aecd44b30554c9f82e825275d600d778502922b73ad7f"
+ },
+ "pub5100": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/5000/slac-pub-5100.pdf",
+  "what": "Whitlow et al. 1989 combined analysis (SLAC-PUB-5100)",
+  "http": "200",
+  "date": "2026-12-30T01:33:18",
+  "bytes": 1162181,
+  "file": "literature/pdf/pub5100/paper.pdf",
+  "sha256": "eaa0b5a8fcbd3232ac37378688c1e74f893066ba7a88e8a3996beb931c2d7792"
+ },
+ "pub1758": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/1750/slac-pub-1758.pdf",
+  "what": "Atwood et al. 1976, 50 and 60 degrees (SLAC-PUB-1758)",
+  "http": "200",
+  "date": "2026-12-30T01:33:20",
+  "bytes": 1166836,
+  "file": "literature/pdf/pub1758/paper.pdf",
+  "sha256": "575112a25f61a569c74654bdc86ebf6b21158cde60c33076f9625a0743cf0474"
+ },
+ "pub5814": {
+  "url": "https://www.slac.stanford.edu/pubs/slacpubs/5750/slac-pub-5814.pdf",
+  "what": "Dasu et al. (SLAC-PUB-5814)",
+  "http": "200",
+  "date": "2026-12-30T01:33:25",
+  "bytes": 4808778,
+  "file": "literature/pdf/pub5814/paper.pdf",
+  "sha256": "9424c6fe81cfb1308b7b7570f4d752563ec1ee8d2c151ba17896300882bf6728"
+ },
+ "bcdms89": {
+  "url": "https://inspirehep.net/files/92e02d144a9edecfdc6c75d83b650587",
+  "what": "BCDMS 1989, F2 and R of the proton from muons (CERN-EP/89-06)",
+  "http": "200",
+  "date": "2026-12-30T01:34:04",
+  "bytes": 45391,
+  "file": "literature/pdf/bcdms89/paper.xml",
+  "sha256": "4c8342bb5f37fc3cc91a915aee353f8f6e347de9f08464fe7ddfdac9c408b4e1"
+ },
+ "pub2933": {
+  "url": "https://inspirehep.net/files/98ae500a9b9e879fdc36bf116fafe854",
+  "what": "Mestayer et al. 1982, ratio sigma_L/sigma_T, journal version of the 1974 experiment (SLAC-PUB-2933)",
+  "http": "200",
+  "date": "2026-12-30T02:40:56",
+  "bytes": 739252,
+  "file": "literature/pdf/pub2933/paper.pdf",
+  "sha256": "79f8649ede8fe1746872b0c81d0dba76ebd16e706765b01b155f0bb1ccec4e70"
+ },
+ "riordan92": {
+  "url": "https://inspirehep.net/files/90ba9674ad34bb45f161327cb8cbf442",
+  "what": "Riordan 1992, the discovery of quarks (SLAC-PUB-5724)",
+  "http": "200",
+  "date": "2026-12-30T02:40:56",
+  "bytes": 2351666,
+  "file": "literature/pdf/riordan92/paper.pdf",
+  "sha256": "b9b6828e6f3536b7f7917aa87156b16774c5680baa0aababf1f67d8e26ce8726"
+ },
+ "bjorken82": {
+  "url": "https://inspirehep.net/files/f8acd2cc2c586fb887b5dbb203d238ec",
+  "what": "Bjorken 1982, particle physics and the SLAC linac 1962-1982 (FERMILAB-Conf-82/57-THY); reproduces a figure of SLAC proposal P-4",
+  "http": "200",
+  "date": "2026-12-30T02:40:56",
+  "bytes": 1631888,
+  "file": "literature/pdf/bjorken82/paper.pdf",
+  "sha256": "f659a4d3445269b57f995c6a5ef81c747fc9618e939736ee5bfd972e1b3d7887"
+ }
+}

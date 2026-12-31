@@ -1,0 +1,6 @@
+{"source": "SLAC-PUB-642 (1969), Fig. 1: 10.0 GeV, 6 degrees, data of 1968. (a) before any radiative correction, dashed line = calculated elastic tail, (c) corrected over measured",
+ "how_read": "page rendered at 200 dpi; centre of the dot in pixels against the frame (rows 186 = 2.0 and 894 = 0). One pixel is 0.003.",
+ "unit": "1e-30 cm2/GeV/sr", "reading_error": 0.004,
+ "uncorrected": [{"W_GeV": 2.502, "value": 0.804, "bar": 0.0155}, {"W_GeV": 3.001, "value": 0.644, "bar": 0.0155}, {"W_GeV": 3.501, "value": 0.593, "bar": 0.018}],
+ "elastic_tail_at_W_3.5": 0.120,
+ "radiation_lengths": {"note": "not printed in SLAC-PUB-642; taken from Poucher's thesis, Table 2.2 (page 27), 6 degrees, hydrogen: before 0.00113, liquid 0.00853 (half on each side), after 0.00830", "before": 0.005395, "after": 0.012565}}
