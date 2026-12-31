@@ -245,7 +245,7 @@ A muon is 207 times heavier than an electron and radiates far less. The NMC expe
 This leaves 32 muon points, 20 at 90 GeV and 12 at 120 GeV. The net change by the correction, \(|\)one-photon over measured value \(- 1|\), is at most 3.3%. The five printed systematic errors are treated as the table prescribes (those of the two energies independent between beam energies, the others common), with 2% for the height at each beam energy.
 Muons give \(n=0.003\pm0.038\) and electrons \(0.073\pm0.041\), 1.3 standard deviations apart; no single bin differs by more than 0.4. **Muons show the same slow fall** (*holds up*, within the limits named next).
 
-The comparison is not fully independent of SLAC. NMC shifted the heights of its data sets relative to each other, by \(-2.7%\) at 90 and \(+1.1%\) at 120 GeV, after a joint fit with data of SLAC and BCDMS, and above \(x=0.12\) it used the parametrisation of \(R\) by Whitlow et al. A shift that depends on beam energy can change a slope. We undid the shifts:\(^\dagger\) the muon slope becomes \(0.011\pm0.038\), 1.1 standard deviations from the electrons. With a free height for each beam energy, which makes any such shift irrelevant, it is \(-0.010\pm0.038\) (1.5). With \(R=0.18\) it is 0.002.
+The comparison is not fully independent of SLAC. NMC shifted the heights of its data sets relative to each other, by \(-2.7\%\) at 90 and \(+1.1\%\) at 120 GeV, after a joint fit with data of SLAC and BCDMS, and above \(x=0.12\) it used the parametrisation of \(R\) by Whitlow et al. A shift that depends on beam energy can change a slope. We undid the shifts:\(^\dagger\) the muon slope becomes \(0.011\pm0.038\), 1.1 standard deviations from the electrons. With a free height for each beam energy, which makes any such shift irrelevant, it is \(-0.010\pm0.038\) (1.5). With \(R=0.18\) it is 0.002.
 The agreement does not rest on the shifts. It covers four bins and one experiment. The muon values lie about 6% lower than ours in height, which does not affect the slopes.
 
 # 9. Verdict by the rules fixed in advance
@@ -275,10 +275,10 @@ We think that this condition does not measure what it was meant to. In all of th
 | \(R=0.5\) | \(0.23\) | \(0.03\) | 2540 | 1037 | \(0.43\) |
 | formulas of Stein et al. | \(0.22\) | \(0.03\) | 2607 | 994 | \(0.51\) |
 | photons along the electrons only | \(0.26\) | \(0.06\) | 2515 | 981 | \(0.48\) |
-| material \(+10%\) | \(0.26\) | \(0.06\) | 2486 | 943 | \(0.53\) |
-| radiated inelastic part \(-20%\) | \(0.24\) | \(0.04\) | 2677 | 1100 | \(0.33\) |
-| radiated inelastic part \(+20%\) | \(0.27\) | \(0.07\) | 2309 | 852 | \(0.54\) |
-| elastic tail \(+10%\) | \(0.25\) | \(0.05\) | 2507 | 966 | \(0.52\) |
+| material \(+10\%\) | \(0.26\) | \(0.06\) | 2486 | 943 | \(0.53\) |
+| radiated inelastic part \(-20\%\) | \(0.24\) | \(0.04\) | 2677 | 1100 | \(0.33\) |
+| radiated inelastic part \(+20\%\) | \(0.27\) | \(0.07\) | 2309 | 852 | \(0.54\) |
+| elastic tail \(+10\%\) | \(0.25\) | \(0.05\) | 2507 | 966 | \(0.52\) |
 | angle formula removed | \(0.24\) | \(0.04\) | 2537 | 986 | \(0.47\) |
 | 4-degree data added | \(0.25\) | \(0.06\) | 2686 | 1084 | \(0.50\) |
 | without 6 degrees | \(0.30\) | \(0.06\) | 786 | 507 | \(0.46\) |
@@ -292,14 +292,14 @@ We think that this condition does not measure what it was meant to. In all of th
 | heights, tails and trend free\(^{\mathrm c}\) | \(-0.69\) | \(-0.58\) | 9 | 7 | \(1.22\) |
 
 [3pt]
-\parbox{0.93\textwidth}{ \(^{\mathrm a}\) \(R\) falling from 0.5 to 0 with \(Q^2\), radiated part \(+20%\), elastic tail \(-10%\), material \(+10%\), cross-section at low \(Q^2\) doubled, angle formula applied twice. \(^{\mathrm b}\) The opposite of each. \(^{\mathrm c}\) In this case the corrected values have no meaningful slope: the unconstrained trend tilts all spectra.}
+\parbox{0.93\textwidth}{ \(^{\mathrm a}\) \(R\) falling from 0.5 to 0 with \(Q^2\), radiated part \(+20\%\), elastic tail \(-10\%\), material \(+10\%\), cross-section at low \(Q^2\) doubled, angle formula applied twice. \(^{\mathrm b}\) The opposite of each. \(^{\mathrm c}\) In this case the corrected values have no meaningful slope: the unconstrained trend tilts all spectra.}
 **Table 2.** *Variations.\(^\dagger\) A selection of 20 of the 50 settings, chosen to show each kind of change and the extremes; all are in `results/robust.json` of the repository. \(n\): common slope of the corrected values at fixed \(x\) and \(x'\); “falling”: smallest \(\Delta\) of the assumptions fixed in advance with mean slope 1 or more; “\(n=1\)”: \(\Delta\) of the best function with mean slope 1; last column: slope at \(T\le0.2\), fixed \(x\). An assumption is excluded from \(\Delta=25\). The lower part gives up knowledge that the experiment had. The search for “\(n=1\)” was repeated for this table and differs from Section 6 by one unit. Changing the elastic tail alone leaves \(\Delta\) as it is, because the free overall height absorbs the change.*
 
 We repeated the analysis with 50 settings (Table 2). Five of them give up knowledge of the errors: heights known to 10% only, heights free, both tails free, everything free, and the printed systematic errors taken as independent from point to point. We count the other 45 as within or near known errors. In these, the common slope runs from 0.11 to 0.36 at fixed \(x\) and from \(-0.04\) to 0.16 at fixed \(x'\). Every clearly falling assumption fixed in advance stays excluded, with \(\Delta\) of at least 786; the best function with slope 1 costs at least 507, with slope 0.5 at least 42.
 
 #### When does the test lose its power?
 
-If both tails may take any size in every spectrum, slope 1 is still excluded (\(\Delta=159\)) and would need radiated parts 2.2 to 9.1 times the calculated ones. If the heights of all spectra are free, slope 1 still costs 48, and the heights would have to be wrong by \(-61\) to \(+37%\); but slope 0.5 is then allowed. If heights, tails and trend are all free at once, the test decides nothing (\(\Delta=7\) for slope 1).
+If both tails may take any size in every spectrum, slope 1 is still excluded (\(\Delta=159\)) and would need radiated parts 2.2 to 9.1 times the calculated ones. If the heights of all spectra are free, slope 1 still costs 48, and the heights would have to be wrong by \(-61\) to \(+37\%\); but slope 0.5 is then allowed. If heights, tails and trend are all free at once, the test decides nothing (\(\Delta=7\) for slope 1).
 The result therefore rests on calibration: the experimenters state that they knew each spectrum to better than 10%.
 
 #### The common slope is not a constant of nature.
