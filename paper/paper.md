@@ -425,22 +425,22 @@ independent repetition and criticism are welcome.
 
 # References
 
-1. E. D. Bloom et al., High-energy inelastic e-p scattering at 6 and 10 degrees, Phys. Rev. Lett. 23, 930 (1969), \doi{10.1103/PhysRevLett.23.930}; read as SLAC-PUB-642.
-2. M. Breidenbach et al., Observed behavior of highly inelastic electron-proton scattering, Phys. Rev. Lett. 23, 935 (1969), \doi{10.1103/PhysRevLett.23.935}; read as SLAC-PUB-650.
-3. M. Riordan, The discovery of quarks, Science 256, 1287 (1992), \doi{10.1126/science.256.5061.1287}; read as SLAC-PUB-5724.
-4. H. W. Kendall, Deep inelastic scattering: experiments on the proton and the observation of scaling, Rev. Mod. Phys. 63, 597 (1991), \doi{10.1103/RevModPhys.63.597}; read as the Nobel lecture, nobelprize.org.
+1. E. D. Bloom et al., High-energy inelastic e-p scattering at 6 and 10 degrees, Phys. Rev. Lett. 23, 930 (1969), [doi:10.1103/PhysRevLett.23.930](https://doi.org/10.1103/PhysRevLett.23.930); read as SLAC-PUB-642.
+2. M. Breidenbach et al., Observed behavior of highly inelastic electron-proton scattering, Phys. Rev. Lett. 23, 935 (1969), [doi:10.1103/PhysRevLett.23.935](https://doi.org/10.1103/PhysRevLett.23.935); read as SLAC-PUB-650.
+3. M. Riordan, The discovery of quarks, Science 256, 1287 (1992), [doi:10.1126/science.256.5061.1287](https://doi.org/10.1126/science.256.5061.1287); read as SLAC-PUB-5724.
+4. H. W. Kendall, Deep inelastic scattering: experiments on the proton and the observation of scaling, Rev. Mod. Phys. 63, 597 (1991), [doi:10.1103/RevModPhys.63.597](https://doi.org/10.1103/RevModPhys.63.597); read as the Nobel lecture, nobelprize.org.
 5. J. D. Bjorken, Particle physics and the SLAC linac: 1962–1982, FERMILAB-Conf-82/57-THY (1982), p. 13 and Fig. 13, https://inspirehep.net/literature/187814.
 6. R. E. Taylor, Inelastic electron-proton scattering in the deep continuum region, SLAC-PUB-677 (1969), https://www.slac.stanford.edu/pubs/slacpubs/0500/slac-pub-0677.pdf.
-7. L. W. Whitlow, Deep inelastic structure functions from electron scattering on hydrogen, deuterium, and iron, thesis, SLAC-357 (1990), \doi{10.2172/1454058}.
-8. B. Badelek, D. Bardin, K. Kurek and C. Scholz, Radiative correction schemes in deep inelastic muon scattering, Z. Phys. C 66, 591 (1995), \doi{10.1007/BF01579633}, arXiv:hep-ph/9403238.
+7. L. W. Whitlow, Deep inelastic structure functions from electron scattering on hydrogen, deuterium, and iron, thesis, SLAC-357 (1990), [doi:10.2172/1454058](https://doi.org/10.2172/1454058).
+8. B. Badelek, D. Bardin, K. Kurek and C. Scholz, Radiative correction schemes in deep inelastic muon scattering, Z. Phys. C 66, 591 (1995), [doi:10.1007/BF01579633](https://doi.org/10.1007/BF01579633), arXiv:hep-ph/9403238.
 9. M. W. Krasny, Radiative corrections to DIS, Acta Phys. Polon. B 39, 1605 (2008), arXiv:0805.0690.
-10. M. D. Mestayer, A measurement of the proton structure functions using inelastic electron scattering, thesis, SLAC-214 (1978), \doi{10.2172/6852995}.
-11. M. D. Mestayer et al., The ratio \(\sigma_L/\sigma_T\) from deep-inelastic electron scattering, Phys. Rev. D 27, 285 (1983), \doi{10.1103/PhysRevD.27.285}; read as SLAC-PUB-2933.
-12. S. Stein et al., Electron scattering at 4\(^\circ\) with energies of 4.5–20 GeV, Phys. Rev. D 12, 1884 (1975), \doi{10.1103/PhysRevD.12.1884}; read as SLAC-PUB-1528.
-13. G. Miller et al., Inelastic electron-proton scattering at large momentum transfers, Phys. Rev. D 5, 528 (1972), \doi{10.1103/PhysRevD.5.528}; read as SLAC-PUB-815.
+10. M. D. Mestayer, A measurement of the proton structure functions using inelastic electron scattering, thesis, SLAC-214 (1978), [doi:10.2172/6852995](https://doi.org/10.2172/6852995).
+11. M. D. Mestayer et al., The ratio \(\sigma_L/\sigma_T\) from deep-inelastic electron scattering, Phys. Rev. D 27, 285 (1983), [doi:10.1103/PhysRevD.27.285](https://doi.org/10.1103/PhysRevD.27.285); read as SLAC-PUB-2933.
+12. S. Stein et al., Electron scattering at 4\(^\circ\) with energies of 4.5–20 GeV, Phys. Rev. D 12, 1884 (1975), [doi:10.1103/PhysRevD.12.1884](https://doi.org/10.1103/PhysRevD.12.1884); read as SLAC-PUB-1528.
+13. G. Miller et al., Inelastic electron-proton scattering at large momentum transfers, Phys. Rev. D 5, 528 (1972), [doi:10.1103/PhysRevD.5.528](https://doi.org/10.1103/PhysRevD.5.528); read as SLAC-PUB-815.
 14. G. Miller, Inelastic electron scattering at large angles, thesis, SLAC-129 (1971), https://inspirehep.net/literature/67114.
 15. W. B. Atwood, Electron scattering off hydrogen and deuterium at 50 and 60 degrees, thesis, SLAC-185 (1975), https://inspirehep.net/literature/100718.
-16. L. W. Mo and Y. S. Tsai, Radiative corrections to elastic and inelastic \(ep\) and \(\mu p\) scattering, Rev. Mod. Phys. 41, 205 (1969), \doi{10.1103/RevModPhys.41.205}; read as SLAC-PUB-380.
+16. L. W. Mo and Y. S. Tsai, Radiative corrections to elastic and inelastic \(ep\) and \(\mu p\) scattering, Rev. Mod. Phys. 41, 205 (1969), [doi:10.1103/RevModPhys.41.205](https://doi.org/10.1103/RevModPhys.41.205); read as SLAC-PUB-380.
 17. Y. S. Tsai, Radiative corrections to electron scatterings, SLAC-PUB-848 (1971), https://www.slac.stanford.edu/pubs/slacpubs/0750/slac-pub-0848.pdf.
-18. M. Arneodo et al. (New Muon Collaboration), Measurement of the proton and deuteron structure functions, \(F_2^p\) and \(F_2^d\), and of the ratio \(\sigma_L/\sigma_T\), Nucl. Phys. B 483, 3 (1997), \doi{10.1016/S0550-3213(96)00538-X}, arXiv:hep-ph/9610231v2.
+18. M. Arneodo et al. (New Muon Collaboration), Measurement of the proton and deuteron structure functions, \(F_2^p\) and \(F_2^d\), and of the ratio \(\sigma_L/\sigma_T\), Nucl. Phys. B 483, 3 (1997), [doi:10.1016/S0550-3213(96)00538-X](https://doi.org/10.1016/S0550-3213(96)00538-X), arXiv:hep-ph/9610231v2.
 19. J. S. Poucher, Inelastic electron-deuteron scattering at high energies, thesis, MIT (1971), https://hdl.handle.net/1721.1/13333.
